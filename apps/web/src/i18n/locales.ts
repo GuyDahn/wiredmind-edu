@@ -4,7 +4,7 @@
  * scripts, and the tests all read this file.
  */
 
-/** Fully translated and indexed. `pnpm i18n:check` fails if any key is missing. */
+/** Fully translated. `pnpm i18n:check` fails if any key is missing. Only INDEXED_LOCALES go to search. */
 export const LOCALES = [
   "en",
   "he",
@@ -29,6 +29,29 @@ export const LOCALES = [
 export type Locale = (typeof LOCALES)[number];
 
 export const DEFAULT_LOCALE: Locale = "en";
+
+/**
+ * Languages a person has reviewed, the only ones offered to search. The rest
+ * are served noindex, follow and left out of the sitemaps and hreflang, so
+ * unreviewed machine translation does not count against the site. Add a
+ * locale here once someone fluent has checked its copy.
+ */
+export const INDEXED_LOCALES: readonly Locale[] = [
+  "en",
+  "he",
+  "de",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "hi",
+  "ja",
+  "ko",
+];
+
+export function isIndexedLocale(value: string): value is Locale {
+  return (INDEXED_LOCALES as readonly string[]).includes(value);
+}
 
 /** Remembers a language picked from the language menu, and nothing else. */
 export const LOCALE_COOKIE = "NEXT_LOCALE";

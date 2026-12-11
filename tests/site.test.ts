@@ -21,7 +21,7 @@ import {
   stillMoment,
 } from "../apps/web/src/site/cascade-scene.js";
 import { readFileSync } from "node:fs";
-import { LOCALES } from "../apps/web/src/i18n/locales.js";
+import { INDEXED_LOCALES, LOCALES } from "../apps/web/src/i18n/locales.js";
 import { cascadeSvg } from "../apps/web/src/site/cascade-svg.js";
 import {
   homeJsonLd,
@@ -436,7 +436,11 @@ describe("site metadata", () => {
       languages: Record<string, string>;
     };
     assert.equal(alternates.canonical, `${SITE_URL}/he/modules/escape`);
-    assert.equal(Object.keys(alternates.languages).length, LOCALES.length + 1);
+    assert.equal(
+      Object.keys(alternates.languages).length,
+      INDEXED_LOCALES.length + 1,
+    );
+    assert.equal(alternates.languages.ru, undefined);
     assert.equal(
       alternates.languages["x-default"],
       `${SITE_URL}/en/modules/escape`,
@@ -455,13 +459,14 @@ describe("site metadata", () => {
     assert.equal(languageAlternates("/")["x-default"], `${SITE_URL}/en`);
   });
 
-  it("lists every page in one sitemap per language, each naming its translations", () => {
+  it("lists every page in one sitemap per indexed language, each naming its translations", () => {
     const index = sitemapIndexXml(new Map());
     for (const locale of LOCALES) {
-      assert.match(
-        index,
-        new RegExp(`<loc>${SITE_URL}/sitemaps/${locale}\\.xml</loc>`),
+      const listed = new RegExp(
+        `<loc>${SITE_URL}/sitemaps/${locale}\\.xml</loc>`,
       );
+      if (INDEXED_LOCALES.includes(locale)) assert.match(index, listed);
+      else assert.doesNotMatch(index, listed);
     }
     const xml = localeSitemapXml("he", () => "2026-09-27T10:00:00+03:00");
     const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(
@@ -474,7 +479,11 @@ describe("site metadata", () => {
       ),
     );
     const links = xml.match(/<xhtml:link rel="alternate"/g) ?? [];
-    assert.equal(links.length, SITEMAP_PAGES.length * (LOCALES.length + 1));
+    assert.equal(
+      links.length,
+      SITEMAP_PAGES.length * (INDEXED_LOCALES.length + 1),
+    );
+    assert.doesNotMatch(xml, /hreflang="(pl|pt-BR|ru|tr|ar|id|vi|zh-CN)"/);
     assert.match(xml, /hreflang="x-default" href="https:\/\/[^"/]+\/en"/);
     assert.match(xml, /<lastmod>2026-09-27T10:00:00\+03:00<\/lastmod>/);
     assert.doesNotMatch(xml, /sim-bench/);

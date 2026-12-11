@@ -41,7 +41,13 @@ function routeLanguage(request: NextRequest): NextResponse {
     acceptLanguage: request.headers.get("accept-language"),
     country: request.headers.get("x-vercel-ip-country"),
   });
-  if (decision.kind === "next") return NextResponse.next();
+  if (decision.kind === "next") {
+    const response = NextResponse.next();
+    // An unreviewed translation: readable, followable, not in search.
+    if (decision.noindex)
+      response.headers.set("X-Robots-Tag", "noindex, follow");
+    return response;
+  }
   const target = request.nextUrl.clone();
   target.pathname = decision.pathname;
   if (decision.kind === "rewrite") {
