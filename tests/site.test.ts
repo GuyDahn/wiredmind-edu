@@ -483,7 +483,10 @@ describe("site metadata", () => {
       links.length,
       SITEMAP_PAGES.length * (INDEXED_LOCALES.length + 1),
     );
-    assert.doesNotMatch(xml, /hreflang="(pl|pt-BR|ru|tr|ar|id|vi|zh-CN)"/);
+    assert.doesNotMatch(
+      xml,
+      /hreflang="(es|nl|hi|ja|pl|pt-BR|ru|tr|ar|id|vi|zh-CN)"/,
+    );
     assert.match(xml, /hreflang="x-default" href="https:\/\/[^"/]+\/en"/);
     assert.match(xml, /<lastmod>2026-09-27T10:00:00\+03:00<\/lastmod>/);
     assert.doesNotMatch(xml, /sim-bench/);

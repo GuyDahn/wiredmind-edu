@@ -40,13 +40,9 @@ export const INDEXED_LOCALES: readonly Locale[] = [
   "en",
   "he",
   "de",
-  "es",
+  "ko",
   "fr",
   "it",
-  "nl",
-  "hi",
-  "ja",
-  "ko",
 ];
 
 export function isIndexedLocale(value: string): value is Locale {

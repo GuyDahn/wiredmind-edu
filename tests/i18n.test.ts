@@ -196,6 +196,15 @@ describe("routing", () => {
     }
     assert.deepEqual(route("/ru/about"), { kind: "next", noindex: true });
     assert.deepEqual(route("/de/about"), { kind: "next" });
+    assert.deepEqual(route("/ja/about"), { kind: "next", noindex: true });
+    assert.deepEqual([...INDEXED_LOCALES].sort(), [
+      "de",
+      "en",
+      "fr",
+      "he",
+      "it",
+      "ko",
+    ]);
   });
 
   it("fixes the spelling of a language and keeps the rest", () => {
