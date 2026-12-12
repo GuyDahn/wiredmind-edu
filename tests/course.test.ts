@@ -34,9 +34,9 @@ describe("course mapping", () => {
         assert.ok(courseLessonTitle(number, "en"));
       }
     }
-    assert.deepEqual(courseLessonsFor("smell-memory"), [2, 6]);
-    assert.deepEqual(courseLessonsFor("compass"), [2, 4]);
-    assert.deepEqual(courseLessonsFor("escape"), [2, 4, 7]);
+    assert.deepEqual(courseLessonsFor("smell-memory"), [3, 2, 6]);
+    assert.deepEqual(courseLessonsFor("compass"), [3, 2, 4]);
+    assert.deepEqual(courseLessonsFor("escape"), [3, 2, 4, 7]);
   });
 
   it("says aligned with the syllabus, and claims no partnership", () => {
