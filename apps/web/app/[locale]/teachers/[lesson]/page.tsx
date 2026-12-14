@@ -347,7 +347,9 @@ export default async function TeacherGuidePage({
           </dl>
         </Section>
 
-        <Section title={g("curriculumTitle")}>
+        {/* Off paper while it is only a placeholder: it pushed the English
+            escape guide onto a fifth page. */}
+        <Section title={g("curriculumTitle")} className="print:hidden">
           {/* TODO: confirm with the biology instructors. No official curriculum
               codes or unit names go here until they have. The same note is
               written into the page as an HTML comment, below. */}
@@ -444,9 +446,17 @@ function CourseBox({ lessonId, locale }: { lessonId: string; locale: string }) {
   );
 }
 
-function Section({ title, children }: { title: string; children: ReactNode }) {
+function Section({
+  title,
+  children,
+  className = "",
+}: {
+  title: string;
+  children: ReactNode;
+  className?: string;
+}) {
   return (
-    <section className="mt-10 print:mt-5">
+    <section className={`mt-10 print:mt-5 ${className}`}>
       <h2 className="break-after-avoid text-xl font-semibold tracking-tight text-fg print:text-[13pt]">
         {title}
       </h2>

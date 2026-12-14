@@ -57,24 +57,24 @@
   "evolutionLesson": 3,
   "lessons": {
     "smell-memory": {
-      "courseLessons": [2, 6],
+      "courseLessons": [3, 2, 6],
       "when": {
-        "he": "אחרי השיעור על תקשורת בין תאי עצב, או כפתיחה לשיעור על למידה וזיכרון.",
-        "en": "After the lesson on communication between neurons, or to open the lesson on learning and memory."
+        "he": "בשיעור 3, כשמלמדים מסילות עצביות: התלמידים עוקבים אחרי מסילה אמיתית מהריח ועד הזיכרון. אפשר גם אחרי השיעור על תקשורת בין תאי עצב, או כפתיחה לשיעור על למידה וזיכרון.",
+        "en": "In lesson 3, when neural pathways are taught: students follow a real pathway from a smell to a memory. It also works after the lesson on communication between neurons, or to open the lesson on learning and memory."
       }
     },
     "compass": {
-      "courseLessons": [2, 4],
+      "courseLessons": [3, 2, 4],
       "when": {
-        "he": "בשיעור על חישה ותפיסה, כדוגמה למוח שעוקב אחרי הכיוון שאליו הוא פונה.",
-        "en": "In the lesson on sensing and perception, as an example of a brain keeping track of which way it faces."
+        "he": "בשיעור 3, כשמלמדים מסילות עצביות: התלמידים עוקבים אחרי מסילה אמיתית מהאור ועד תחושת הכיוון. אפשר גם בשיעור על חישה ותפיסה.",
+        "en": "In lesson 3, when neural pathways are taught: students follow a real pathway from light to a sense of direction. It also works in the lesson on sensing and perception."
       }
     },
     "escape": {
-      "courseLessons": [2, 4, 7],
+      "courseLessons": [3, 2, 4, 7],
       "when": {
-        "he": "בשיעור על הבסיס העצבי של התנהגות, כדוגמה למסלול קצר מראייה לתנועה.",
-        "en": "In the lesson on the neural basis of behavior, as an example of a short path from seeing to moving."
+        "he": "בשיעור 3, כשמלמדים מסילות עצביות: התלמידים עוקבים אחרי מסילה אמיתית מהראייה ועד הקפיצה. אפשר גם בשיעור על הבסיס העצבי של התנהגות.",
+        "en": "In lesson 3, when neural pathways are taught: students follow a real pathway from seeing to jumping. It also works in the lesson on the neural basis of behavior."
       }
     }
   }
