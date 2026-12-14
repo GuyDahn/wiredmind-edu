@@ -10,6 +10,7 @@ import {
   direction,
   ENDONYMS,
   FALLBACK_LOCALES,
+  INDEXED_LOCALES,
   LOCALES,
   localePath,
   OG_LOCALES,
@@ -184,12 +185,26 @@ describe("routing", () => {
     });
   });
 
-  it("serves a URL that names its language as is", () => {
+  it("serves a URL that names its language as is, unreviewed ones noindex", () => {
     for (const locale of LOCALES) {
-      assert.deepEqual(route(`/${locale}/about`, { acceptLanguage: "ja" }), {
-        kind: "next",
-      });
+      assert.deepEqual(
+        route(`/${locale}/about`, { acceptLanguage: "ja" }),
+        INDEXED_LOCALES.includes(locale)
+          ? { kind: "next" }
+          : { kind: "next", noindex: true },
+      );
     }
+    assert.deepEqual(route("/ru/about"), { kind: "next", noindex: true });
+    assert.deepEqual(route("/de/about"), { kind: "next" });
+    assert.deepEqual(route("/ja/about"), { kind: "next", noindex: true });
+    assert.deepEqual([...INDEXED_LOCALES].sort(), [
+      "de",
+      "en",
+      "fr",
+      "he",
+      "it",
+      "ko",
+    ]);
   });
 
   it("fixes the spelling of a language and keeps the rest", () => {

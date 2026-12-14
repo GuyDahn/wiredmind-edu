@@ -1,4 +1,4 @@
-import { LOCALES, localePath, type Locale } from "../i18n/locales.js";
+import { INDEXED_LOCALES, localePath, type Locale } from "../i18n/locales.js";
 import { LESSONS } from "../viewer/modules.js";
 import { absoluteUrl, languageAlternates } from "./page-meta.js";
 import { questionPath, QUESTIONS, QUESTIONS_PATH } from "./questions.js";
@@ -61,11 +61,11 @@ function escapeXml(value: string): string {
     .replace(/"/g, "&quot;");
 }
 
-/** /sitemap.xml: one sitemap per language. */
+/** /sitemap.xml: one sitemap per indexed language. */
 export function sitemapIndexXml(
   lastmods: ReadonlyMap<Locale, string | null>,
 ): string {
-  const entries = LOCALES.map((locale) => {
+  const entries = INDEXED_LOCALES.map((locale) => {
     const lastmod = lastmods.get(locale);
     return [
       "  <sitemap>",

@@ -1,4 +1,4 @@
-import { LOCALES, type Locale } from "@/src/i18n/locales";
+import { INDEXED_LOCALES, type Locale } from "@/src/i18n/locales";
 import { lastModified, latest } from "@/src/site/lastmod";
 import {
   pageSources,
@@ -11,7 +11,7 @@ export const dynamic = "force-static";
 /** The sitemap index robots.txt points at: one sitemap per language. */
 export function GET() {
   const lastmods = new Map<Locale, string | null>(
-    LOCALES.map((locale) => [
+    INDEXED_LOCALES.map((locale) => [
       locale,
       latest(
         SITEMAP_PAGES.map((page) => lastModified(pageSources(page, locale))),

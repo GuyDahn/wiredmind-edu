@@ -3,6 +3,7 @@ import {
   canonicalLocale,
   DEFAULT_LOCALE,
   isFallbackLocale,
+  isIndexedLocale,
   isLocale,
   localePath,
 } from "./locales.js";
@@ -11,7 +12,7 @@ import {
 const FIRST_LESSON = "/modules/smell-memory";
 
 export type RouteDecision =
-  | { kind: "next" }
+  | { kind: "next"; noindex?: true }
   | {
       kind: "redirect";
       status: 307 | 308;
@@ -30,7 +31,8 @@ export type RouteDecision =
  *   another. A visitor who tells us nothing moves to English for good. That
  *   is what a search crawler sees, and a temporary redirect made Google index
  *   `/` in place of `/en`, against the English page's own canonical link.
- * - A URL that names a live language is served as is, never redirected.
+ * - A URL that names a live language is served as is, never redirected;
+ *   noindex if nobody has reviewed that language yet (INDEXED_LOCALES).
  * - A language spelled in the wrong case moves to the right spelling.
  * - A language without a translation serves the English page at its own URL.
  * - Anything else is a page from before the site had languages, which was
@@ -63,7 +65,11 @@ export function routeRequest({
     };
   }
   const [, first = "", ...rest] = pathname.split("/");
-  if (isLocale(first)) return { kind: "next" };
+  if (isLocale(first)) {
+    return isIndexedLocale(first)
+      ? { kind: "next" }
+      : { kind: "next", noindex: true };
+  }
   const named = canonicalLocale(first);
   if (named && named !== first) {
     return {
