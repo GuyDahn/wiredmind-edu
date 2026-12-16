@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import {
   DEFAULT_LOCALE,
   INDEXED_LOCALES,
+  isIndexedLocale,
   LOCALES,
   localePath,
   OG_LOCALES,
@@ -52,6 +53,7 @@ export function pageMetadata({
   description,
   image,
   imageAlt,
+  index = true,
 }: {
   locale: Locale;
   /** The page without its language, e.g. /about. */
@@ -64,7 +66,15 @@ export function pageMetadata({
   description: string;
   image: string;
   imageAlt: string;
+  /**
+   * False for a page kept out of search on purpose (the glossary, the
+   * worksheets). A language nobody has reviewed is kept out too.
+   */
+  index?: boolean;
 }): Metadata {
+  // A noindex page gets no hreflang: it is not in any language cluster, and
+  // pointing it at indexed pages tells Google it is one more copy of them.
+  const indexable = index && isIndexedLocale(locale);
   const url = absoluteUrl(localePath(locale, path));
   const card = {
     url: image,
@@ -76,7 +86,12 @@ export function pageMetadata({
   return {
     title: { absolute: title },
     description,
-    alternates: { canonical: url, languages: languageAlternates(path) },
+    alternates: indexable
+      ? { canonical: url, languages: languageAlternates(path) }
+      : { canonical: url },
+    // The middleware already sends X-Robots-Tag for an unreviewed language;
+    // the meta tag says the same to anything that reads only the HTML.
+    ...(indexable ? {} : { robots: { index: false, follow: true } }),
     openGraph: {
       type: "website",
       siteName: SITE_NAME,

@@ -35,10 +35,10 @@ export async function generateMetadata({
       shareTitle: t("glossary.title"),
       description: t("glossary.metaDescription"),
       image: shareImagePath(locale, "home", card.version),
+      // Out of search with the term pages, whose definitions it lists.
+      index: false,
       imageAlt: card.alt,
     }),
-    // Out of search with the term pages, whose definitions it lists.
-    robots: { index: false, follow: true },
   };
 }
 

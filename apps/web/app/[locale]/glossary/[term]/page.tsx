@@ -55,11 +55,11 @@ export async function generateMetadata({
       description: t(`terms.${id}.text`),
       image: shareImagePath(locale, "home", card.version),
       imageAlt: card.alt,
+      // A sentence or two of definition, in 18 languages, read to Google as
+      // thin pages made at scale: it crawled them and kept them out of the
+      // index. The page stays for readers; search gets the lessons and answers.
+      index: false,
     }),
-    // A sentence or two of definition, in 18 languages, read to Google as
-    // thin pages made at scale: it crawled them and kept them out of the
-    // index. The page stays for readers; search gets the lessons and answers.
-    robots: { index: false, follow: true },
   };
 }
 

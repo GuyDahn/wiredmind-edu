@@ -459,6 +459,29 @@ describe("site metadata", () => {
     assert.equal(languageAlternates("/")["x-default"], `${SITE_URL}/en`);
   });
 
+  it("keeps hreflang off noindex pages and marks them noindex", () => {
+    const base = {
+      path: "/glossary/gaba",
+      title: "t · WiredMind",
+      shareTitle: "t",
+      description: "d",
+      image: "/og/en/home.png?v=1",
+      imageAlt: "alt",
+    };
+    for (const meta of [
+      pageMetadata({ ...base, locale: "en", index: false }),
+      pageMetadata({ ...base, locale: "ru" }),
+    ]) {
+      const alternates = meta.alternates as Record<string, unknown>;
+      assert.equal(alternates.languages, undefined);
+      assert.ok(String(alternates.canonical).startsWith(SITE_URL));
+      assert.deepEqual(meta.robots, { index: false, follow: true });
+    }
+    const indexed = pageMetadata({ ...base, locale: "de" });
+    assert.equal(indexed.robots, undefined);
+    assert.ok((indexed.alternates as Record<string, unknown>).languages);
+  });
+
   it("lists every page in one sitemap per indexed language, each naming its translations", () => {
     const index = sitemapIndexXml(new Map());
     for (const locale of LOCALES) {

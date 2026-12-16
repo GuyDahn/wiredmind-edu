@@ -61,7 +61,7 @@ describe("glossary", () => {
         new URL(`../apps/web/app/[locale]/glossary/${page}`, import.meta.url),
         "utf8",
       );
-      assert.match(source, /robots: \{ index: false, follow: true \}/);
+      assert.match(source, /index: false,/);
     }
   });
 
