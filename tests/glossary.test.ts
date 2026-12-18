@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { describe, it } from "node:test";
-import { LOCALES } from "../apps/web/src/i18n/locales.js";
+import { isIndexedLocale, LOCALES } from "../apps/web/src/i18n/locales.js";
 import type { MessageTree } from "../apps/web/src/i18n/messages.js";
 import {
   findTerm,
@@ -164,12 +164,16 @@ describe("questions", () => {
     for (const question of QUESTIONS) {
       assert.ok(paths.includes(questionPath(question)));
     }
+    // Languages search does not index may show the newer parts in English.
+    const english = flatten(readCatalog("en")!);
     for (const locale of LOCALES) {
       const flat = flatten(readCatalog(locale)!);
       for (const question of QUESTIONS) {
-        for (const part of ["title", "short", ...ANSWER_PARTS]) {
+        for (const part of ["title", "short", ...ANSWER_PARTS, "classroom"]) {
+          const key = `questions.items.${question.id}.${part}`;
           assert.ok(
-            flat.get(`questions.items.${question.id}.${part}`),
+            flat.get(key) ??
+              (isIndexedLocale(locale) ? undefined : english.get(key)),
             `${locale} ${question.id}.${part}`,
           );
         }

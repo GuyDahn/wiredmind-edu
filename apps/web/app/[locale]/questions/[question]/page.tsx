@@ -97,6 +97,21 @@ export default async function QuestionPage({
           ))}
         </div>
 
+        <section
+          aria-labelledby="in-class"
+          className="mt-10 rounded-xl border border-border p-5"
+        >
+          <h2
+            id="in-class"
+            className="text-xl font-semibold tracking-tight text-fg"
+          >
+            {t("questions.classroomTitle")}
+          </h2>
+          <p className="mt-3 text-lg leading-relaxed text-fg-muted">
+            {own("classroom")}
+          </p>
+        </section>
+
         <section aria-labelledby="in-lessons" className="mt-12">
           <h2
             id="in-lessons"

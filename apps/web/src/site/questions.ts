@@ -59,7 +59,7 @@ export const QUESTIONS: readonly Question[] = [
 ];
 
 /** The paragraphs of every answer, after its one-sentence short answer. */
-export const ANSWER_PARTS = ["a", "b"] as const;
+export const ANSWER_PARTS = ["a", "b", "c", "d"] as const;
 
 export function questionPath(question: Question): string {
   return `${QUESTIONS_PATH}/${question.slug}`;

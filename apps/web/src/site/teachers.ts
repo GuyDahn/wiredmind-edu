@@ -66,3 +66,34 @@ export const LESSON_SIMPLIFIED: Readonly<Record<string, readonly string[]>> = {
   escape: ["a", "b"],
 };
 export const WORKSHEET_QUESTIONS = ["a", "b"] as const;
+
+/** The ten-minute check before class, in order. */
+export const PREP = [
+  "run",
+  "classMode",
+  "network",
+  "print",
+  "language",
+] as const;
+
+/** What students see in the app and what to press, in the order it comes. */
+export const CLICK_PATH = [
+  "story",
+  "zoom",
+  "read",
+  "steps",
+  "predict",
+  "question",
+  "free",
+  "share",
+  "lost",
+] as const;
+
+/** Shorter ways to run a lesson. */
+export const SHORT_FORMATS = ["twenty", "noDevices", "homework"] as const;
+
+/** Problems teachers meet in class, each with its fix. */
+export const TROUBLE = ["blank", "slow", "fast", "ahead", "phone"] as const;
+
+/** Each lesson's science background for the teacher, in paragraphs. */
+export const BACKGROUND = ["a", "b", "c"] as const;

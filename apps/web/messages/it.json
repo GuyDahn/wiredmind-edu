@@ -946,39 +946,58 @@
         "title": "Come sentono gli odori i moscerini?",
         "short": "Un moscerino annusa soprattutto con le due antenne. I recettori olfattivi si attivano quando arriva un odore e il segnale va al cervello, che lo smista.",
         "a": "Un moscerino non ha il naso. Sente gli odori soprattutto con le due antenne, che sono coperte di peli minuscoli, e dentro ogni pelo ci sono i recettori olfattivi: cellule nervose che si attivano quando vi si posa la molecola di odore giusta. Un moscerino della frutta ha circa 50 tipi di recettori, e ogni tipo risponde al proprio insieme di odori. È con questo miscuglio di segnali che il moscerino distingue un odore dall’altro.",
-        "b": "I recettori mandano il segnale al lobo antennale, la prima tappa degli odori nel cervello. Lì tutti i recettori dello stesso tipo si incontrano nello stesso punto, così un odore diventa uno schema di punti attivi. I neuroni di proiezione portano questo schema più in profondità, fino al corpo fungiforme, dove il moscerino collega gli odori a esperienze buone e cattive."
+        "b": "I recettori mandano il segnale al lobo antennale, la prima tappa degli odori nel cervello. Lì tutti i recettori dello stesso tipo si incontrano nello stesso punto, così un odore diventa uno schema di punti attivi. I neuroni di proiezione portano questo schema più in profondità, fino al corpo fungiforme, dove il moscerino collega gli odori a esperienze buone e cattive.",
+        "c": "I moscerini non annusano solo il cibo. Alcuni loro sensori rilevano l’anidride carbonica, che i moscerini evitano, e altri captano i feromoni, segnali chimici di altri moscerini. Alcuni odori sono collegati a una reazione fissa: la geosmina, l’odore di una muffa dannosa, fa allontanare un moscerino fin dalla prima volta. La maggior parte degli odori è diversa. Se un moscerino si avvicina a uno di essi dipende da che cosa lo accompagnava in passato, e questo si impara.",
+        "d": "Nelle persone l’olfatto funziona in modo molto simile. Abbiamo circa 400 tipi di recettori olfattivi invece di 50, ma anche in noi tutte le cellule con lo stesso tipo di recettore si incontrano in un unico punto, nel bulbo olfattivo, e l’odore diventa uno schema. È uno dei motivi per cui gli scienziati studiano il moscerino: il suo cervello è piccolo, completamente mappato, ed elabora gli odori come cervelli molto più grandi.",
+        "classroom": "Un riscaldamento di cinque minuti: dai a ogni coppia tre odori, per esempio caffè, limone e vaniglia, e chiedi di descriverli senza nominarli. Poi chiedi come potrebbe un cervello distinguerli con solo 50 tipi di sensori. Di solito gli studenti arrivano all’idea di uno schema distribuito su molti sensori, che è proprio ciò che mostra la lezione."
       },
       "memory": {
         "title": "I moscerini hanno memoria?",
         "short": "Sì. Un moscerino della frutta impara che un odore significa cibo o pericolo e lo ricorda per ore o giorni. Il ricordo si forma nel corpo fungiforme.",
         "a": "Negli esperimenti, i moscerini che incontrano un odore insieme allo zucchero poi camminano verso quell’odore, e quelli che lo incontrano insieme a una lieve scossa elettrica lo evitano. Hanno imparato, e possono ricordarlo per ore, a volte per giorni.",
-        "b": "L’apprendimento avviene nel corpo fungiforme. Circa 2.000 cellule di Kenyon su ciascun lato del cervello danno a ogni odore il proprio schema, e i neuroni di uscita leggono quello schema. Quando un odore arriva con un premio o una punizione, cambia la forza delle sinapsi tra i due gruppi. Gli scienziati pensano che quel cambiamento sia il ricordo. La lezione di WiredMind mostra questo percorso, ma niente al suo interno impara: le sue connessioni non cambiano mai."
+        "b": "L’apprendimento avviene nel corpo fungiforme. Circa 2.000 cellule di Kenyon su ciascun lato del cervello danno a ogni odore il proprio schema, e i neuroni di uscita leggono quello schema. Quando un odore arriva con un premio o una punizione, cambia la forza delle sinapsi tra i due gruppi. Gli scienziati pensano che quel cambiamento sia il ricordo. La lezione di WiredMind mostra questo percorso, ma niente al suo interno impara: le sue connessioni non cambiano mai.",
+        "c": "I ricordi dei moscerini hanno durate diverse. Un solo allenamento dà un ricordo che svanisce in circa un giorno. Più allenamenti intervallati da pause danno una memoria a lungo termine che dura giorni, e si forma solo se i neuroni producono nuove proteine, proprio come la memoria a lungo termine dei mammiferi. La stessa regola vale a scuola: lo studio distribuito nel tempo dura più di quello concentrato la sera prima.",
+        "d": "Molto di ciò che sappiamo sui geni della memoria è partito dai moscerini. Negli anni 1970 alcuni ricercatori trovarono moscerini mutanti che non riuscivano a imparare un odore. A uno di loro, chiamato dunce, mancava un enzima di una via di segnalazione chimica che usano anche i nostri neuroni. I moscerini dimenticano anche in modo attivo: i segnali di dopamina possono indebolire un vecchio ricordo quando si impara qualcosa di nuovo.",
+        "classroom": "Chiedi alla classe di progettare l’esperimento: come si può dimostrare che un moscerino ricorda un odore? Quasi tutti i gruppi arrivano a quello vero. Si associa un odore allo zucchero, si aspetta, poi si lascia scegliere al moscerino tra quell’odore e un altro. Poi chiedi che cosa serve al gruppo di controllo e perché i due odori vengono scambiati tra i gruppi."
       },
       "direction": {
         "title": "Come fa un moscerino a sapere dove è rivolto?",
         "short": "Un moscerino ha una bussola interna: un anello di neuroni in cui una zona attiva segna la direzione. Le svolte la spostano, i riferimenti la tengono ferma.",
         "a": "Al centro del cervello del moscerino, un gruppo di neuroni bussola è collegato ad anello. In ogni momento solo una zona è attiva, e la sua posizione sull’anello rappresenta la direzione verso cui il moscerino è rivolto. Gli scienziati hanno visto per la prima volta questa zona spostarsi nel cervello di un moscerino vivo nel 2015.",
-        "b": "Quando il moscerino gira, i neuroni di svolta spingono la zona attiva lungo l’anello. Da solo questo meccanismo finirebbe per sbagliare, perciò il moscerino usa anche ciò che vede: i neuroni ad anello portano i punti di riferimento, come il sole, e tengono la zona al suo posto. La bussola non è magnetica. È uno schema di attività che il moscerino tiene aggiornato, e al buio va lentamente alla deriva."
+        "b": "Quando il moscerino gira, i neuroni di svolta spingono la zona attiva lungo l’anello. Da solo questo meccanismo finirebbe per sbagliare, perciò il moscerino usa anche ciò che vede: i neuroni ad anello portano i punti di riferimento, come il sole, e tengono la zona al suo posto. La bussola non è magnetica. È uno schema di attività che il moscerino tiene aggiornato, e al buio va lentamente alla deriva.",
+        "c": "Molti insetti si orientano con il cielo. Vedono la luce polarizzata, uno schema sul cielo azzurro che indica dov’è il sole anche quando una nuvola lo nasconde. La bussola del moscerino raccoglie questo schema e la posizione degli oggetti luminosi, e gli permette di mantenere una linea retta per lunghe distanze, per esempio quando parte in cerca di nuovo cibo.",
+        "d": "Anche i mammiferi hanno una bussola. Nei ratti, ogni cellula della direzione della testa si attiva quando la testa punta in una certa direzione, e insieme si comportano proprio come l’anello del moscerino: le svolte spostano l’attività, i punti di riferimento la tengono ferma, e al buio deriva. La versione del moscerino è l’esempio più chiaro, perché lì l’anello è un vero anello di cellule che si può vedere.",
+        "classroom": "Provalo con la classe: un volontario chiude gli occhi, gira su sé stesso tre volte e indica la porta. Quasi tutti sbagliano di molto. Poi riprova a occhi aperti. È la lezione in un minuto: contare le proprie svolte porta pian piano fuori strada, e i punti di riferimento correggono l’errore."
       },
       "swat": {
         "title": "Perché è così difficile schiacciare una mosca?",
         "short": "La mosca vede arrivare lo scacciamosche molto presto, e un circuito di fuga veloce la fa decollare in pochi centesimi di secondo, prima del colpo.",
         "a": "Tre cose giocano a favore della mosca. I suoi occhi coprono quasi tutto lo spazio intorno, quindi è difficile avvicinarsi da dietro. La sua vista è più veloce della nostra, e una mano le sembra lenta. E ha neuroni con un solo compito: si attivano quando qualcosa si ingrandisce in fretta nel campo visivo, come uno scacciamosche che si avvicina.",
-        "b": "Questi neuroni di avvicinamento sono collegati alla fibra gigante, una cellula nervosa molto spessa che scende dal cervello fino ai neuroni che muovono le zampe del salto. Una fibra spessa trasmette il segnale in fretta, così l’ordine di saltare arriva quasi subito. Quando ha un attimo, il moscerino prima sposta le zampe, così il salto lo allontana dallo scacciamosche. In un’emergenza, la fibra gigante può lanciarlo subito."
+        "b": "Questi neuroni di avvicinamento sono collegati alla fibra gigante, una cellula nervosa molto spessa che scende dal cervello fino ai neuroni che muovono le zampe del salto. Una fibra spessa trasmette il segnale in fretta, così l’ordine di saltare arriva quasi subito. Quando ha un attimo, il moscerino prima sposta le zampe, così il salto lo allontana dallo scacciamosche. In un’emergenza, la fibra gigante può lanciarlo subito.",
+        "c": "I filmati ad alta velocità mostrano come funziona questa preparazione. Entro circa 200 ms da quando vede una minaccia, il moscerino sistema le zampe in base alla direzione da cui arriva: se viene da davanti, si inclina indietro e salta all’indietro; se viene da un lato, si inclina dall’altro. Il laboratorio di Michael Dickinson lo ha mostrato nel 2008. Quindi, per prendere un moscerino, conviene mirare un po’ davanti a lui, dove sta per andare.",
+        "d": "I moscerini non sono gli unici animali con un neurone gigante per la fuga. Ce l’hanno anche calamari e gamberi di fiume, per lo stesso motivo: una fibra più spessa conduce il segnale più in fretta. L’assone gigante del calamaro è così largo che gli scienziati riuscirono a infilarci un filo sottile, e negli anni 1950 questo permise di capire come si propaga un impulso nervoso.",
+        "classroom": "Proietta il passaggio della fuga alla velocità più lenta, con la riproduzione passo passo. Chiedi agli studenti di contare i gruppi di cellule che il segnale attraversa dall’occhio alla zampa e di scriverli in ordine. Poi chiedi quante tappe pensano che abbia lo stesso percorso in una persona, e perché ci vorrebbe più tempo."
       },
       "reaction": {
         "title": "Quanto è veloce il tempo di reazione di una mosca?",
         "short": "Il salto di fuga più rapido del moscerino parte pochi centesimi di secondo dopo il pericolo. A una persona serve un quarto di secondo solo per reagire.",
         "a": "Quando qualcosa piomba su un moscerino, il segnale va dagli occhi ai muscoli delle zampe in poche decine di millisecondi. Un millisecondo è un millesimo di secondo. Nella lezione di WiredMind, i neuroni del salto si attivano circa 30 ms dopo la comparsa dello scacciamosche. Quel valore viene da un modello semplice, non da una registrazione su un moscerino, ma l’ordine di grandezza è giusto. Una persona impiega circa 250 ms solo per reagire a un lampo di luce.",
-        "b": "La velocità sta nel cablaggio. Il percorso è breve: i neuroni di avvicinamento, poi la fibra gigante, poi i neuroni del salto. La fibra gigante è insolitamente spessa, e questo fa viaggiare veloce il suo segnale. E in un moscerino vero passa il segnale attraverso sinapsi elettriche, canali diretti tra le cellule quasi senza ritardo."
+        "b": "La velocità sta nel cablaggio. Il percorso è breve: i neuroni di avvicinamento, poi la fibra gigante, poi i neuroni del salto. La fibra gigante è insolitamente spessa, e questo fa viaggiare veloce il suo segnale. E in un moscerino vero passa il segnale attraverso sinapsi elettriche, canali diretti tra le cellule quasi senza ritardo.",
+        "c": "Perché noi siamo più lenti? Il nostro segnale fa una strada più lunga: dagli occhi attraverso varie aree del cervello che riconoscono che cosa succede e decidono che cosa fare, poi lungo il midollo spinale fino a muscoli molto più lontani. La maggior parte delle nostre sinapsi è chimica, e ognuna aggiunge un piccolo ritardo. La fuga rapida del moscerino salta quasi tutto questo: poche cellule, distanze brevi e collegamenti elettrici diretti.",
+        "d": "Il più veloce non è sempre il migliore. Il decollo istantaneo della fibra gigante è goffo, e il moscerino spesso fa una capriola mentre parte. Quando una minaccia si avvicina più lentamente, il moscerino preferisce un decollo più lento, in cui prima alza le ali e poi vola via in modo stabile. Il suo cervello sceglie tra i due a seconda di quanto in fretta la minaccia cresce nel campo visivo.",
+        "classroom": "Misura il tempo di reazione umano con un righello: uno studente lo tiene, l’altro aspetta con le dita aperte all’altezza dello zero e lo afferra quando cade. Una presa a 15 cm vuol dire circa 175 ms. Ogni coppia fa cinque prese e calcola la media, poi confronta la classe con i 30 ms del moscerino nella lezione e chiedi dove va a finire il tempo in più."
       },
       "neurons": {
         "title": "Quanti neuroni ha il cervello di un moscerino?",
         "short": "Circa 140.000. Nel 2024 sono stati mappati tutti nel cervello di un singolo moscerino della frutta adulto, con oltre 50 milioni di sinapsi tra loro.",
         "a": "Il cervello di un moscerino della frutta è più piccolo di un seme di papavero e contiene circa 140.000 neuroni. Un cervello umano ne ha centinaia di migliaia di volte di più. Eppure, con quel cervello il moscerino vola, trova il cibo, impara gli odori e sfugge a uno scacciamosche.",
-        "b": "La mappa completa di un sistema nervoso, con ogni neurone e ogni sinapsi, si chiama connettoma. Il moscerino della frutta è uno dei pochissimi animali il cui cervello intero è stato mappato in questo modo. Le lezioni di WiredMind funzionano su una mappa diversa e più recente: il connettoma del cervello e del cordone nervoso di un moscerino maschio, e ogni lezione usa un circuito di 3.000-4.500 dei suoi neuroni."
+        "b": "La mappa completa di un sistema nervoso, con ogni neurone e ogni sinapsi, si chiama connettoma. Il moscerino della frutta è uno dei pochissimi animali il cui cervello intero è stato mappato in questo modo. Le lezioni di WiredMind funzionano su una mappa diversa e più recente: il connettoma del cervello e del cordone nervoso di un moscerino maschio, e ogni lezione usa un circuito di 3.000-4.500 dei suoi neuroni.",
+        "c": "La mappatura ha richiesto anni. Gli scienziati hanno tagliato il cervello di un moscerino in circa 7.000 fettine, ognuna molto più sottile di un batterio, hanno fotografato ogni fettina al microscopio elettronico e hanno usato l’IA per seguire ogni cellula da una fettina all’altra. Centinaia di ricercatori e volontari hanno poi controllato e corretto il tracciato a mano, in un progetto chiamato FlyWire.",
+        "d": "La mappa divide i neuroni del moscerino in più di 8.000 tipi cellulari. Quasi tutti vanno in coppie uguali, uno per lato del cervello, e molti tipi hanno solo poche cellule, per questo è facile confrontare il cervello di un moscerino con quello di un altro. La mappa mostra quale cellula è collegata a quale e quante sinapsi le uniscono. Non mostra quanto è forte ogni segnale nel moscerino vivo, né come cambia quando il moscerino impara.",
+        "classroom": "Scrivi i numeri uno accanto all’altro alla lavagna: un moscerino della frutta ha circa 140.000 neuroni, un’ape mellifera circa 1 milione, un topo circa 70 milioni e una persona circa 86 miliardi. Chiedi che cosa riesce a fare un moscerino con così pochi neuroni, e che cosa potrebbero dare quelli in più a un animale più grande."
       }
-    }
+    },
+    "classroomTitle": "Come usarlo in classe"
   },
   "teachers": {
     "meta": {
@@ -1055,7 +1074,67 @@
       "journeyNote": "Il corpo e il cervello vengono da due moscerini diversi, mostrati insieme nelle loro dimensioni reali. Dillo alla classe.",
       "predictTitle": "La previsione",
       "predictHow": "Prima del passaggio in cui si silenzia, gli studenti scelgono che cosa succederà secondo loro. Fai prima votare per alzata di mano. Non c’è nessun punteggio, e una previsione sbagliata non costa nulla.",
-      "predictExpected": "Risposta attesa"
+      "predictExpected": "Risposta attesa",
+      "prepTitle": "Prima della lezione: un controllo di 10 minuti",
+      "prep": {
+        "run": "Apri l’indirizzo della lezione sul computer da cui proietterai e falla una volta dall’inizio alla fine. Ci vogliono circa dieci minuti, e dopo conoscerai ogni schermata che vedranno gli studenti.",
+        "classMode": "Attiva «{classMode}» con il pulsante a forma di schermo sopra il cervello. Testo e pulsanti si ingrandiscono per il proiettore, e l’indirizzo termina con ?mode=class, così puoi salvarlo nei preferiti in quel modo.",
+        "network": "Prova la lezione sul telefono di uno studente con la rete della scuola. Il circuito si scarica la prima volta che si apre una lezione, quindi aprila sul computer del proiettore qualche minuto prima di iniziare.",
+        "print": "Stampa una scheda di lavoro per coppia, e scrivi l’indirizzo della lezione alla lavagna o mandalo nel gruppo della classe.",
+        "language": "Ogni studente può scegliere la propria lingua dal menu delle lingue in cima alla pagina, così una classe mista può lavorare fianco a fianco."
+      },
+      "clickTitle": "Passo passo nell’app",
+      "clickLead": "Che cosa vedono gli studenti, in ordine, e che cosa premere. I nomi tra virgolette sono quelli dei pulsanti sullo schermo.",
+      "click": {
+        "story": "La lezione si apre con un breve fumetto. Premi «{next}» per passare da una vignetta all’altra, oppure «{skipStory}» se la classe l’ha già letto.",
+        "zoom": "Poi arriva lo zoom, dal moscerino intero fino a un singolo neurone. Premi «{zoomIn}» a ogni livello, fai la domanda di quel livello presa da questa guida, poi premi «{startMission}».",
+        "read": "Prima del primo passaggio, premi il pulsante «?» sopra il cervello. Le sue quattro brevi schermate spiegano che cosa significano le linee, i colori e i pulsanti. Leggile ad alta voce una volta, e la classe saprà leggere lo schermo da sola.",
+        "steps": "Ogni passaggio dice quale pulsante premere, e quel pulsante si illumina in fondo allo schermo. Gli altri pulsanti restano bloccati fino al gioco libero, così nessuno salta avanti per sbaglio.",
+        "predict": "Prima del passaggio in cui si zittiscono le cellule, gli studenti scelgono che cosa pensano succederà. Il pulsante compare solo dopo la scelta, così ogni studente si impegna in un’ipotesi.",
+        "question": "Dopo l’ultimo passaggio arriva «{question}». Una risposta sbagliata non viene segnata come errore: la lezione invita a provarne un’altra, quindi lascia che le coppie discutano prima di scegliere.",
+        "free": "Poi «{freePlay}» sblocca tutti i pulsanti. «{speed}» rallenta il segnale, e «{stepMode}» si ferma dopo che ogni gruppo di cellule si attiva, il modo più chiaro per mostrare l’ordine al proiettore. Gli esercizi sotto il cervello nascondono le risposte dietro «{showAnswer}».",
+        "share": "«{share}» copia un link che ripete il percorso di uno studente, pressione per pressione. Chiedilo come compito, e aprilo per vedere esattamente che cosa ha fatto.",
+        "lost": "Perso? «{again}» torna al passaggio 1, il pulsante con la lente riapre lo zoom e il pulsante «?» riapre la spiegazione dello schermo."
+      },
+      "shortTitle": "Quando il tempo è poco",
+      "short": {
+        "twenty": {
+          "title": "Una versione da 20 minuti",
+          "text": "Fai la domanda d’apertura (3 min). Avvia «{showMe}» sullo schermo condiviso e fermati prima della domanda della lezione (7 min). Fai votare la classe per alzata di mano sulla domanda, poi rivela la risposta (5 min). Chiudi con una domanda di discussione e un’idea sbagliata presa da questa guida (5 min)."
+        },
+        "noDevices": {
+          "title": "Senza dispositivi per gli studenti",
+          "text": "Fai tutta la lezione dal tuo schermo. Prima di ogni pressione la classe dice ad alta voce una previsione, e ogni volta viene alla lavagna uno studente diverso a premere il pulsante. Le coppie compilano la scheda mentre guardano."
+        },
+        "homework": {
+          "title": "Come compito a casa",
+          "text": "Gli studenti aprono la lezione a casa, la finiscono e ti mandano il link che ottengono con «{share}», insieme alla scheda di lavoro. Inizia la lezione successiva proiettando il percorso di uno studente e discutendolo."
+        }
+      },
+      "troubleTitle": "Se qualcosa non funziona",
+      "trouble": {
+        "blank": {
+          "problem": "Il cervello non compare.",
+          "fix": "La grafica del browser (WebGL) è disattivata, spesso da un’impostazione della scuola. Apri la lezione in un altro browser o su un telefono."
+        },
+        "slow": {
+          "problem": "La lezione si carica lentamente.",
+          "fix": "Alla prima visita si scarica il circuito. Apri la lezione sul computer del proiettore prima di iniziare, e dopo si aprirà più in fretta."
+        },
+        "fast": {
+          "problem": "Va troppo veloce per seguirla.",
+          "fix": "La lezione scorre già al rallentatore. Nel gioco libero, imposta «{speed}» al minimo, oppure attiva «{stepMode}»."
+        },
+        "ahead": {
+          "problem": "Gli studenti corrono e perdono il punto.",
+          "fix": "Chiedi alle coppie di scrivere una previsione sulla scheda prima di ogni pressione, e controllala girando tra i banchi. Niente si muove finché non premono, quindi la lezione li aspetta."
+        },
+        "phone": {
+          "problem": "Lo schermo del telefono sembra piccolo.",
+          "fix": "Gira il telefono in orizzontale, trascina il cervello per ruotarlo e allarga con due dita per ingrandire. Oppure fai condividere a ogni coppia un tablet o un portatile."
+        }
+      },
+      "backgroundTitle": "Approfondimento per l’insegnante"
     },
     "worksheet": {
       "eyebrow": "Scheda per gli studenti · Lezione {number}",
@@ -1133,7 +1212,12 @@
           "circuit": "L’odore entra dalle cellule arancioni. Secondo te, quale colore raggiunge per ultimo?",
           "neuron": "Il punto è una sola attivazione. Come potrebbe una sola cellula informare il resto del cervello di un odore?"
         },
-        "predictWhy": "Con le smistatrici di odori silenziate l’odore entra lo stesso, quindi l’arancione e il giallo si accendono, ma nessuna combinazione arriva ai lettori di ricordi, in rosa."
+        "predictWhy": "Con le smistatrici di odori silenziate l’odore entra lo stesso, quindi l’arancione e il giallo si accendono, ma nessuna combinazione arriva ai lettori di ricordi, in rosa.",
+        "background": {
+          "a": "Un moscerino della frutta sente gli odori con neuroni recettori che si trovano sulle antenne e su due piccoli organi vicino alla bocca. Ognuno di questi neuroni porta un tipo principale di recettore olfattivo, e il moscerino ne ha circa 50 tipi. Tutti i neuroni con lo stesso recettore mandano i loro assoni allo stesso piccolo nodo di sinapsi nel lobo antennale, chiamato glomerulo. Così un odore arriva al cervello come uno schema di glomeruli attivi, proprio come nel bulbo olfattivo di un mammifero.",
+          "b": "I neuroni di proiezione portano questo schema al corpo fungiforme, che contiene circa 2.000 cellule di Kenyon per ogni lato del cervello. Ogni cellula di Kenyon ascolta una manciata di neuroni di proiezione scelti quasi a caso, e solo una piccola parte delle cellule di Kenyon si attiva per un dato odore. Questo codice sparso tiene separati gli odori simili. Un piccolo gruppo di neuroni di uscita, circa 20 tipi, legge le cellule di Kenyon e spinge il moscerino verso un odore o lontano da esso.",
+          "c": "L’apprendimento avviene dove le cellule di Kenyon incontrano i neuroni di uscita. Quando un odore arriva insieme a zucchero o a una scossa, i neuroni a dopamina rilasciano dopamina su queste sinapsi e ne cambiano la forza, così in seguito lo stesso odore attiva i neuroni di uscita in modo diverso. Per questo il corpo fungiforme è un modello classico della memoria. La lezione mostra il percorso che questa memoria usa, ma il suo modello non ha dopamina e le sue sinapsi non cambiano mai."
+        }
       },
       "compass": {
         "goal": "Gli studenti vedono che un anello di neuroni conserva la direzione del moscerino sotto forma di una sola zona di attività, e che l’inibizione dei neuroni ad anello tiene ferma quella zona.",
@@ -1193,7 +1277,12 @@
           "circuit": "Queste cellule formano un anello. Perché un anello potrebbe essere una buona forma per una bussola?",
           "neuron": "Questa è una cellula di rotta. Se si attiva, secondo te che cosa dice su dove è rivolto il moscerino?"
         },
-        "predictWhy": "Le cellule di rotta continuano ad attivarsi, quindi il picco non sparisce. Senza punti di riferimento che lo ancorino, scivola via dal suo posto e vaga."
+        "predictWhy": "Le cellule di rotta continuano ad attivarsi, quindi il picco non sparisce. Senza punti di riferimento che lo ancorino, scivola via dal suo posto e vaga.",
+        "background": {
+          "a": "La bussola del moscerino si trova nel complesso centrale, al centro del cervello. Le sue cellule della direzione, chiamate neuroni E-PG, ricevono i loro ingressi nel corpo ellissoide, una struttura a forma di ciambella. In ogni momento è attivo solo un gruppo di cellule della direzione vicine, un «picco» di attività, e la posizione del picco lungo l’anello rappresenta la direzione verso cui è rivolto il moscerino. Johannes Seelig e Vivek Jayaraman videro per la prima volta il picco muoversi in un moscerino vivo nel 2015.",
+          "b": "Girare sposta il picco. I neuroni di svolta, chiamati neuroni P-EN, ricevono un segnale sulla rotazione del moscerino stesso e si collegano a cellule della direzione che stanno una posizione più avanti lungo l’anello: una svolta a sinistra spinge il picco in un verso, una a destra nell’altro. Il moscerino aggiorna la sua direzione a partire dai propri movimenti, come quando giri su te stesso a occhi chiusi e sai ancora più o meno dove sei rivolto.",
+          "c": "Contare solo le svolte accumula errori, quindi la vista corregge. I neuroni ad anello portano nel corpo ellissoide informazioni visive, per esempio dov’è il sole o un bordo luminoso. Inibiscono le cellule della direzione, e così ancorano il picco al mondo. Senza di loro il picco deriva, ed è ciò che mostra il passaggio della lezione in cui li si zittisce. Anche i mammiferi hanno un sistema simile: le cellule della direzione della testa, scoperte nei ratti negli anni 1980."
+        }
       },
       "escape": {
         "goal": "Gli studenti seguono un riflesso dagli occhi ai muscoli delle zampe in circa 30 millisecondi, e mostrano che la fuga veloce dipende da un solo anello della catena: la fibra gigante.",
@@ -1253,7 +1342,12 @@
           "circuit": "Centinaia di cellule blu e solo due linee rosse, una per lato. Che cosa noti nel percorso?",
           "neuron": "Questa cellula è insolitamente spessa. Perché un filo spesso aiuterebbe una fuga veloce?"
         },
-        "predictWhy": "I neuroni di avvicinamento si attivano ancora, quindi il moscerino vede lo scacciamosche, ma con la fibra gigante silenziata il segnale non arriva mai ai neuroni del salto, che restano spenti."
+        "predictWhy": "I neuroni di avvicinamento si attivano ancora, quindi il moscerino vede lo scacciamosche, ma con la fibra gigante silenziata il segnale non arriva mai ai neuroni del salto, che restano spenti.",
+        "background": {
+          "a": "La fuga di un moscerino comincia negli occhi. Neuroni visivi come LC4 e LPLC2 si attivano quando qualcosa diventa rapidamente più grande nel campo visivo, come fa un oggetto in rotta di collisione. Sono i neuroni di avvicinamento della lezione. Si collegano alla fibra gigante, un neurone molto grande per ogni lato del cervello che scende nel cordone nervoso, l’equivalente del midollo spinale nel moscerino.",
+          "b": "La fibra gigante passa il segnale soprattutto attraverso giunzioni comunicanti, sinapsi elettriche che lasciano passare la corrente direttamente da una cellula alla successiva quasi senza ritardo. Comanda il motoneurone del muscolo del salto nella zampa e, tramite un altro neurone, i muscoli del volo, così un impulso nella fibra gigante fa decollare il moscerino in pochi millisecondi. Conta anche lo spessore: una fibra più larga conduce il segnale più in fretta.",
+          "c": "I moscerini hanno due vie di fuga. Quando c’è tempo, un moscerino prima alza le ali e poi decolla in modo stabile. Quando la minaccia è vicinissima, la fibra gigante si attiva e il moscerino parte subito, meno stabile ma prima. Alcuni ricercatori lo hanno mostrato nel 2014 filmando migliaia di decolli ad alta velocità. La lezione riproduce solo la via veloce, attraverso la fibra gigante."
+        }
       }
     }
   },

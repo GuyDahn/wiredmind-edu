@@ -15,6 +15,8 @@ import { PrintButton } from "@/src/site/print-button";
 import { LINK_CLASS } from "@/src/site/rich-text";
 import { SITE_NAME, SITE_URL } from "@/src/site/site";
 import {
+  BACKGROUND,
+  CLICK_PATH,
   demoHref,
   DISCUSSION,
   guidePath,
@@ -23,7 +25,10 @@ import {
   LESSON_TOPICS,
   MISCONCEPTIONS,
   PLAN,
+  PREP,
+  SHORT_FORMATS,
   TEACHERS_PATH,
+  TROUBLE,
   worksheetPath,
 } from "@/src/site/teachers";
 import { JOURNEY_LEVELS } from "@/src/viewer/journey";
@@ -95,6 +100,22 @@ export default async function TeacherGuidePage({
     return expected ? [{ step, right: expected.id }] : [];
   });
   const lessonUrl = `${SITE_URL}${localePath(locale, entry.path)}`;
+  // The app's own button names, so the guide always says what the screen says.
+  const buttons = {
+    next: t("viewer.story.next"),
+    skipStory: t("viewer.story.skip"),
+    zoomIn: t("viewer.journey.in"),
+    startMission: t("viewer.journey.start"),
+    classMode: t("viewer.classMode.label"),
+    showMe: t("viewer.demo.start"),
+    question: t("viewer.lesson.question"),
+    freePlay: t("viewer.lesson.freePlay"),
+    speed: t("viewer.playback.speed"),
+    stepMode: t("viewer.playback.stepMode"),
+    showAnswer: t("viewer.exercises.showAnswer"),
+    share: t("viewer.toolbar.share"),
+    again: t("viewer.lesson.again"),
+  };
   return (
     <>
       <div className="print:hidden">
@@ -157,6 +178,16 @@ export default async function TeacherGuidePage({
           <p>{g("setup")}</p>
         </Section>
 
+        <Section title={g("prepTitle")}>
+          <ol className="flex list-decimal flex-col gap-2 ps-5">
+            {PREP.map((id) => (
+              <li key={id} className="break-inside-avoid">
+                {g(`prep.${id}`, buttons)}
+              </li>
+            ))}
+          </ol>
+        </Section>
+
         <Section title={g("topicsTitle")}>
           <dl className="flex flex-col gap-3">
             {(LESSON_TOPICS[entry.id] ?? []).map((topic) => (
@@ -168,6 +199,14 @@ export default async function TeacherGuidePage({
               </div>
             ))}
           </dl>
+        </Section>
+
+        <Section title={g("backgroundTitle")}>
+          <div className="flex flex-col gap-3">
+            {BACKGROUND.map((id) => (
+              <p key={id}>{own(`background.${id}`)}</p>
+            ))}
+          </div>
         </Section>
 
         <Section title={g("planTitle")}>
@@ -191,6 +230,30 @@ export default async function TeacherGuidePage({
               </li>
             ))}
           </ol>
+        </Section>
+
+        <Section title={g("clickTitle")}>
+          <p>{g("clickLead")}</p>
+          <ol className="mt-3 flex list-decimal flex-col gap-2 ps-5">
+            {CLICK_PATH.map((id) => (
+              <li key={id} className="break-inside-avoid">
+                {g(`click.${id}`, buttons)}
+              </li>
+            ))}
+          </ol>
+        </Section>
+
+        <Section title={g("shortTitle")}>
+          <dl className="flex flex-col gap-3">
+            {SHORT_FORMATS.map((id) => (
+              <div key={id} className="break-inside-avoid">
+                <dt className="font-semibold text-fg">
+                  {g(`short.${id}.title`)}
+                </dt>
+                <dd>{g(`short.${id}.text`, buttons)}</dd>
+              </div>
+            ))}
+          </dl>
         </Section>
 
         <Section title={g("storyTitle")}>
@@ -331,6 +394,19 @@ export default async function TeacherGuidePage({
               {g("realMore")}
             </Link>
           </p>
+        </Section>
+
+        <Section title={g("troubleTitle")}>
+          <dl className="flex flex-col gap-3">
+            {TROUBLE.map((id) => (
+              <div key={id} className="break-inside-avoid">
+                <dt className="font-semibold text-fg">
+                  {g(`trouble.${id}.problem`)}
+                </dt>
+                <dd>{g(`trouble.${id}.fix`, buttons)}</dd>
+              </div>
+            ))}
+          </dl>
         </Section>
 
         <Section title={g("termsTitle")}>

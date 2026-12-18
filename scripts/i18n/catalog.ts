@@ -4,7 +4,11 @@ import {
   TYPE,
   type MessageFormatElement,
 } from "@formatjs/icu-messageformat-parser";
-import { DEFAULT_LOCALE, LOCALES } from "../../apps/web/src/i18n/locales.js";
+import {
+  DEFAULT_LOCALE,
+  isIndexedLocale,
+  LOCALES,
+} from "../../apps/web/src/i18n/locales.js";
 import type { MessagesMeta } from "../../apps/web/src/i18n/messages.js";
 import { LINK_TAGS, TEXT_TAGS } from "../../apps/web/src/site/links.js";
 import { fill } from "../../apps/web/src/site/text.js";
@@ -93,6 +97,40 @@ export function checkHeEnOnly(keys: ReadonlySet<string>, en: Flat): Issue[] {
       key,
       message: "is in _he-en-only.json but not in English",
     }));
+}
+
+/**
+ * Keys written for the languages search indexes (INDEXED_LOCALES) and no
+ * others. The rest are served noindex, so they may lack these keys and show
+ * the English until a translator drafts them.
+ */
+export function readIndexedOnly(): Set<string> {
+  const url = new URL("_indexed-only.json", MESSAGES);
+  if (!existsSync(url)) return new Set();
+  return new Set(readJson<{ keys: string[] }>(url).keys);
+}
+
+/** Problems with the indexed-only list itself. */
+export function checkIndexedOnly(keys: ReadonlySet<string>, en: Flat): Issue[] {
+  return [...keys]
+    .filter((key) => !en.has(key))
+    .map((key) => ({
+      level: "error" as const,
+      key,
+      message: "is in _indexed-only.json but not in English",
+    }));
+}
+
+/** The keys a language may leave to English. */
+export function mayLackFor(
+  locale: string,
+  heEnOnly: ReadonlySet<string>,
+  indexedOnly: ReadonlySet<string>,
+): Set<string> {
+  return new Set([
+    ...(FULL_LOCALES.has(locale) ? [] : heEnOnly),
+    ...(isIndexedLocale(locale) ? [] : indexedOnly),
+  ]);
 }
 
 export function readGlossary(): Glossary {

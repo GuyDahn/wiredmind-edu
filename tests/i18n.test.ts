@@ -27,6 +27,7 @@ import { fill } from "../apps/web/src/site/text.js";
 import { LESSONS } from "../apps/web/src/viewer/modules.js";
 import {
   checkHeEnOnly,
+  checkIndexedOnly,
   checkTranslation,
   displayWidth,
   englishNumbers,
@@ -35,6 +36,8 @@ import {
   readCatalog,
   readGlossary,
   readHeEnOnly,
+  readIndexedOnly,
+  mayLackFor,
   readStyleGuide,
   shapeOf,
   unreviewedKeys,
@@ -432,6 +435,22 @@ describe("translation checks", () => {
     }
   });
 
+  it("keeps the indexed-only list to keys every indexed language has", () => {
+    assert.deepEqual(checkIndexedOnly(new Set(["a.term"]), source), []);
+    assert.equal(checkIndexedOnly(new Set(["a.gone"]), source).length, 1);
+    for (const key of readIndexedOnly()) {
+      for (const locale of INDEXED_LOCALES) {
+        assert.ok(flatten(readCatalog(locale)!).has(key), `${locale} ${key}`);
+      }
+    }
+    // An unreviewed language may leave these keys to English; he may not.
+    const keys = new Set(["x.y"]);
+    assert.ok(mayLackFor("ru", new Set(), keys).has("x.y"));
+    assert.ok(!mayLackFor("de", new Set(), keys).has("x.y"));
+    assert.ok(!mayLackFor("he", keys, keys).has("x.y"));
+    assert.ok(mayLackFor("de", keys, new Set()).has("x.y"));
+  });
+
   it("reads numbers however a language groups and points them", () => {
     assert.deepEqual(
       englishNumbers("3,000 to 4,500 at 0.275 mV, 1–2 periods"),
@@ -572,11 +591,12 @@ describe("English fallback", () => {
           messages as unknown as MessageTree,
         ) as unknown as Parameters<typeof flatten>[0],
       );
+      const mayLack = mayLackFor(locale, only, readIndexedOnly());
       for (const key of en.keys()) {
         const text = merged.get(key);
         assert.ok(text && text.trim() !== "", `${locale} ${key}`);
         if (!flatten(own).has(key)) {
-          assert.ok(only.has(key), `${locale} lacks ${key}, not he/en-only`);
+          assert.ok(mayLack.has(key), `${locale} lacks ${key}`);
         }
       }
     }
