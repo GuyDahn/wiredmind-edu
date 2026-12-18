@@ -7,13 +7,15 @@ import {
   catalogLocales,
   checkSource,
   checkHeEnOnly,
+  checkIndexedOnly,
   checkTranslation,
-  FULL_LOCALES,
   flatten,
   isLive,
+  mayLackFor,
   readCatalog,
   readGlossary,
   readHeEnOnly,
+  readIndexedOnly,
   unreviewedKeys,
   type Issue,
 } from "./i18n/catalog.js";
@@ -28,7 +30,9 @@ import { shareFontIssues } from "./i18n/share-fonts.js";
  * images' fonts can draw every character. Fails on any error, so CI never
  * ships a missing or broken string. Drafts that no reviewer has signed off
  * pass, and are listed. The keys in messages/_he-en-only.json may be missing
- * from every language but Hebrew and English: the site shows English there.
+ * from every language but Hebrew and English, and those in
+ * messages/_indexed-only.json from every language search does not index:
+ * the site shows English there.
  */
 
 const args = process.argv.slice(2);
@@ -42,6 +46,7 @@ const enCatalog = readCatalog(DEFAULT_LOCALE);
 if (!enCatalog) throw new Error("apps/web/messages/en.json is missing");
 const en = flatten(enCatalog);
 const heEnOnly = readHeEnOnly();
+const indexedOnly = readIndexedOnly();
 
 type Row = {
   locale: string;
@@ -83,9 +88,12 @@ for (const locale of locales) {
           target: flat,
           meta: catalog._meta,
           glossary,
-          mayLack: FULL_LOCALES.has(locale) ? new Set() : heEnOnly,
+          mayLack: mayLackFor(locale, heEnOnly, indexedOnly),
         });
-  if (locale === DEFAULT_LOCALE) issues.push(...checkHeEnOnly(heEnOnly, en));
+  if (locale === DEFAULT_LOCALE) {
+    issues.push(...checkHeEnOnly(heEnOnly, en));
+    issues.push(...checkIndexedOnly(indexedOnly, en));
+  }
   if (isLive(locale)) issues.push(...shareFontIssues(locale as Locale, flat));
   const unreviewed = unreviewedKeys(catalog._meta, flat);
   const status =

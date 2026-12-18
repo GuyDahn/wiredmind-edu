@@ -946,39 +946,58 @@
         "title": "Wie riechen Fliegen?",
         "short": "Eine Fliege riecht vor allem mit ihren zwei Antennen. Duftrezeptoren darauf feuern, wenn ein Duft landet, und das Signal wird im Gehirn sortiert.",
         "a": "Eine Fliege hat keine Nase. Sie riecht vor allem mit ihren zwei Antennen. Diese sind mit winzigen Härchen bedeckt, und in jedem Härchen sitzen Duftrezeptoren: Nervenzellen, die feuern, wenn das passende Duftmolekül auf ihnen landet. Eine Fruchtfliege hat etwa 50 Arten von Rezeptoren, und jede Art reagiert auf ihre eigene Auswahl an Düften. An dieser Mischung von Signalen unterscheidet die Fliege einen Duft vom anderen.",
-        "b": "Die Rezeptoren schicken ihr Signal in den Antennallobus, die erste Station für Düfte im Gehirn. Dort treffen sich alle Rezeptoren einer Art an derselben Stelle, sodass aus einem Duft ein Muster aktiver Stellen wird. Projektionsneuronen tragen dieses Muster tiefer ins Gehirn, zum Pilzkörper, wo die Fliege Düfte mit guten und schlechten Erfahrungen verknüpft."
+        "b": "Die Rezeptoren schicken ihr Signal in den Antennallobus, die erste Station für Düfte im Gehirn. Dort treffen sich alle Rezeptoren einer Art an derselben Stelle, sodass aus einem Duft ein Muster aktiver Stellen wird. Projektionsneuronen tragen dieses Muster tiefer ins Gehirn, zum Pilzkörper, wo die Fliege Düfte mit guten und schlechten Erfahrungen verknüpft.",
+        "c": "Fliegen riechen nicht nur Futter. Manche ihrer Sensoren erfassen Kohlendioxid, das Fliegen meiden, andere erfassen Pheromone, chemische Signale anderer Fliegen. Einige Gerüche sind fest mit einer Reaktion verdrahtet: Geosmin, der Geruch eines schädlichen Schimmels, lässt eine Fliege schon beim ersten Mal abdrehen. Die meisten Gerüche sind anders. Ob eine Fliege auf einen zugeht, hängt davon ab, was früher mit ihm zusammen kam, und das ist gelernt.",
+        "d": "Beim Menschen funktioniert das Riechen ganz ähnlich. Wir haben etwa 400 Arten von Duftrezeptoren statt 50, aber auch bei uns treffen sich alle Zellen mit derselben Rezeptorart an einem Ort, im Riechkolben, und ein Geruch wird zu einem Muster. Das ist ein Grund, warum Forschende die Fliege untersuchen: Ihr Gehirn ist klein und vollständig kartiert, und es verarbeitet Gerüche so wie viel größere Gehirne.",
+        "classroom": "Ein Einstieg von fünf Minuten: Geben Sie jedem Paar drei Düfte, etwa Kaffee, Zitrone und Vanille, und lassen Sie jeden beschreiben, ohne ihn zu nennen. Fragen Sie dann, wie ein Gehirn die drei mit nur 50 Sensorarten auseinanderhalten kann. Meist kommen die Schülerinnen und Schüler auf die Idee eines Musters über viele Sensoren, und genau das zeigt die Lektion."
       },
       "memory": {
         "title": "Haben Fliegen ein Gedächtnis?",
         "short": "Ja. Eine Fruchtfliege kann lernen, dass ein Duft Futter oder Gefahr bedeutet, und sich das Stunden bis Tage merken. Das geschieht im Pilzkörper.",
         "a": "In Experimenten laufen Fliegen, die einen Duft zusammen mit Zucker erlebt haben, später auf diesen Duft zu. Fliegen, die ihn zusammen mit einem leichten Stromschlag erlebt haben, meiden ihn. Sie haben gelernt und können es sich stundenlang merken, manchmal sogar tagelang.",
-        "b": "Gelernt wird im Pilzkörper. Etwa 2.000 Kenyon-Zellen auf jeder Seite des Gehirns geben jedem Duft sein eigenes Muster, und Ausgangsneuronen lesen dieses Muster. Kommt ein Duft zusammen mit Belohnung oder Strafe, ändert sich die Stärke der Synapsen zwischen den beiden Gruppen. Forschende vermuten, dass diese Änderung die Erinnerung ist. Die WiredMind-Lektion zeigt diesen Weg, aber nichts darin lernt: Ihre Verbindungen ändern sich nie."
+        "b": "Gelernt wird im Pilzkörper. Etwa 2.000 Kenyon-Zellen auf jeder Seite des Gehirns geben jedem Duft sein eigenes Muster, und Ausgangsneuronen lesen dieses Muster. Kommt ein Duft zusammen mit Belohnung oder Strafe, ändert sich die Stärke der Synapsen zwischen den beiden Gruppen. Forschende vermuten, dass diese Änderung die Erinnerung ist. Die WiredMind-Lektion zeigt diesen Weg, aber nichts darin lernt: Ihre Verbindungen ändern sich nie.",
+        "c": "Fliegengedächtnisse sind unterschiedlich lang. Ein einzelnes Training ergibt eine Erinnerung, die nach etwa einem Tag verblasst. Mehrere Trainings mit Pausen dazwischen ergeben ein Langzeitgedächtnis, das tagelang hält, und es entsteht nur, wenn die Neuronen neue Proteine bilden, genau wie das Langzeitgedächtnis bei Säugetieren. Dieselbe Regel gilt in der Schule: Über die Zeit verteiltes Üben hält länger als Pauken kurz vor der Prüfung.",
+        "d": "Vieles, was wir über die Gene des Gedächtnisses wissen, begann mit Fliegen. In den 1970er-Jahren fanden Forschende mutierte Fliegen, die keinen Geruch lernen konnten. Einem davon, dunce genannt, fehlte ein Enzym in einem chemischen Signalweg, den auch unsere eigenen Neuronen nutzen. Fliegen vergessen auch gezielt: Dopaminsignale können eine alte Erinnerung abschwächen, wenn etwas Neues gelernt wird.",
+        "classroom": "Lassen Sie die Klasse das Experiment entwerfen: Wie könnte man beweisen, dass sich eine Fliege an einen Geruch erinnert? Die meisten Gruppen kommen auf das echte. Man koppelt einen Geruch an Zucker, wartet und lässt die Fliege dann zwischen diesem und einem anderen Geruch wählen. Fragen Sie danach, was die Kontrollgruppe braucht und warum die beiden Gerüche zwischen den Gruppen getauscht werden."
       },
       "direction": {
         "title": "Woher wissen Fliegen, in welche Richtung sie schauen?",
         "short": "Ein innerer Kompass: In einem Ring aus Neuronen zeigt ein aktiver Fleck, wohin die Fliege schaut. Drehungen verschieben ihn, Landmarken halten ihn fest.",
         "a": "Mitten im Gehirn der Fliege sind Kompassneuronen zu einem Ring verschaltet. In jedem Moment ist nur ein Fleck von ihnen aktiv, und seine Position auf dem Ring steht für die Richtung, in die die Fliege schaut. 2015 haben Forschende erstmals beobachtet, wie dieser Fleck im Gehirn einer lebenden Fliege wandert.",
-        "b": "Dreht sich die Fliege, schieben Drehneuronen den Fleck im Ring herum. Das allein würde mit der Zeit ungenau werden, deshalb nutzt die Fliege auch, was sie sieht: Ringneuronen bringen Landmarken wie die Sonne ein und halten den Fleck an seinem Platz. Der Kompass ist nicht magnetisch. Er ist ein Aktivitätsmuster, das die Fliege laufend aktualisiert, und im Dunkeln driftet er langsam."
+        "b": "Dreht sich die Fliege, schieben Drehneuronen den Fleck im Ring herum. Das allein würde mit der Zeit ungenau werden, deshalb nutzt die Fliege auch, was sie sieht: Ringneuronen bringen Landmarken wie die Sonne ein und halten den Fleck an seinem Platz. Der Kompass ist nicht magnetisch. Er ist ein Aktivitätsmuster, das die Fliege laufend aktualisiert, und im Dunkeln driftet er langsam.",
+        "c": "Viele Insekten orientieren sich am Himmel. Sie sehen polarisiertes Licht, ein Muster über den blauen Himmel, das zeigt, wo die Sonne steht, selbst wenn eine Wolke sie verdeckt. Der Kompass der Fliege nimmt dieses Muster und die Lage heller Objekte auf und lässt die Fliege über weite Strecken geradeaus fliegen, etwa wenn sie losfliegt, um neues Futter zu suchen.",
+        "d": "Auch Säugetiere haben einen Kompass. Bei Ratten feuert jede Kopfrichtungszelle, wenn der Kopf in eine bestimmte Richtung zeigt, und zusammen verhalten sie sich ganz wie der Ring der Fliege: Drehungen verschieben die Aktivität, Landmarken halten sie fest, und im Dunkeln driftet sie. Die Version der Fliege ist das klarste Beispiel, denn dort ist der Ring ein echter Ring aus Zellen, den man sehen kann.",
+        "classroom": "Probieren Sie es mit der Klasse aus: Eine Person schließt die Augen, dreht sich dreimal auf der Stelle und zeigt auf die Tür. Die meisten liegen weit daneben. Dann versuchen sie es mit offenen Augen. Das ist die Lektion in einer Minute: Das Mitzählen der eigenen Drehungen geht langsam schief, und Landmarken bringen es wieder in Ordnung."
       },
       "swat": {
         "title": "Warum sind Fliegen so schwer zu erwischen?",
         "short": "Eine Fliege sieht die Klatsche früh, und ein schneller Fluchtschaltkreis bringt sie in Hundertstelsekunden in die Luft, noch bevor die Klatsche trifft.",
         "a": "Drei Dinge helfen der Fliege. Ihre Augen überblicken fast den ganzen Raum um sie herum, sodass man sich kaum von hinten anschleichen kann. Sie sieht schneller als wir, eine Hand wirkt auf sie langsam. Und sie hat Neuronen mit einer einzigen Aufgabe: Sie feuern, wenn etwas im Blickfeld schnell größer wird, so wie eine näher kommende Klatsche.",
-        "b": "Diese Annäherungsneuronen sind mit der Riesenfaser verbunden, einer sehr dicken Nervenzelle, die vom Gehirn hinunter zu den Neuronen der Sprungbeine zieht. Eine dicke Faser leitet ihr Signal schnell, der Befehl zum Sprung kommt also fast sofort an. Wenn ihr einen Moment Zeit bleibt, setzt eine Fliege zuerst ihre Beine um, damit der Sprung sie von der Klatsche wegträgt. Im Notfall kann die Riesenfaser sie sofort abheben lassen."
+        "b": "Diese Annäherungsneuronen sind mit der Riesenfaser verbunden, einer sehr dicken Nervenzelle, die vom Gehirn hinunter zu den Neuronen der Sprungbeine zieht. Eine dicke Faser leitet ihr Signal schnell, der Befehl zum Sprung kommt also fast sofort an. Wenn ihr einen Moment Zeit bleibt, setzt eine Fliege zuerst ihre Beine um, damit der Sprung sie von der Klatsche wegträgt. Im Notfall kann die Riesenfaser sie sofort abheben lassen.",
+        "c": "Hochgeschwindigkeitsaufnahmen zeigen, wie diese Planung funktioniert. Innerhalb von etwa 200 ms, nachdem eine Fliege eine Bedrohung sieht, stellt sie ihre Beine je nach Richtung der Bedrohung: Kommt sie von vorn, lehnt sie sich zurück und springt nach hinten; kommt sie von der Seite, lehnt sie sich zur anderen Seite. Das Labor von Michael Dickinson hat das 2008 gezeigt. Wer eine Fliege fangen will, zielt also etwas vor sie, dorthin, wo sie gleich hinwill.",
+        "d": "Fliegen sind nicht die einzigen Tiere mit einem Riesenneuron für die Flucht. Kalmare und Flusskrebse haben ebenfalls welche, aus demselben Grund: Eine dickere Faser leitet ihr Signal schneller. Das Riesenaxon des Kalmars ist so breit, dass Forschende einen dünnen Draht hineinschieben konnten, und in den 1950er-Jahren ließ sich damit herausfinden, wie sich ein Nervenimpuls ausbreitet.",
+        "classroom": "Projizieren Sie den Fluchtschritt der Lektion in der langsamsten Geschwindigkeit, mit Schritt-für-Schritt-Wiedergabe. Lassen Sie die Schülerinnen und Schüler die Zellgruppen zählen, die das Signal vom Auge zum Bein durchläuft, und sie der Reihe nach aufschreiben. Fragen Sie dann, wie viele Stationen derselbe Weg wohl beim Menschen hat und warum er länger dauern würde."
       },
       "reaction": {
         "title": "Wie lang ist die Reaktionszeit einer Fliege?",
         "short": "Fliegen starten ihren schnellsten Fluchtsprung wenige Hundertstelsekunden, nachdem Gefahr naht. Ein Mensch braucht schon zum Reagieren eine Viertelsekunde.",
         "a": "Wenn etwas auf eine Fliege zurast, läuft das Signal in einigen Dutzend Millisekunden von den Augen zu den Beinmuskeln. Eine Millisekunde ist eine Tausendstelsekunde. In der WiredMind-Lektion feuern die Sprungneuronen etwa 30 ms, nachdem die Klatsche auftaucht. Dieser Wert stammt aus einem einfachen Modell, nicht aus der Messung an einer Fliege, liegt aber in der richtigen Größenordnung. Ein Mensch braucht rund 250 ms, nur um auf einen Lichtblitz zu reagieren.",
-        "b": "Die Geschwindigkeit steckt in der Verschaltung. Der Weg ist kurz: Annäherungsneuronen, dann die Riesenfaser, dann die Sprungneuronen. Die Riesenfaser ist ungewöhnlich dick, deshalb läuft ihr Signal schnell. Und in einer echten Fliege gibt sie das Signal über elektrische Synapsen weiter, direkte Kanäle zwischen Zellen fast ohne Verzögerung."
+        "b": "Die Geschwindigkeit steckt in der Verschaltung. Der Weg ist kurz: Annäherungsneuronen, dann die Riesenfaser, dann die Sprungneuronen. Die Riesenfaser ist ungewöhnlich dick, deshalb läuft ihr Signal schnell. Und in einer echten Fliege gibt sie das Signal über elektrische Synapsen weiter, direkte Kanäle zwischen Zellen fast ohne Verzögerung.",
+        "c": "Warum sind Menschen langsamer? Unser Signal nimmt einen längeren Weg: von den Augen durch mehrere Hirnregionen, die erkennen, was geschieht, und entscheiden, was zu tun ist, dann das Rückenmark hinunter zu Muskeln, die viel weiter entfernt sind. Die meisten unserer Synapsen sind chemisch, und jede fügt eine kleine Verzögerung hinzu. Die schnelle Flucht der Fliege überspringt fast all das: wenige Zellen, kurze Wege und direkte elektrische Verbindungen.",
+        "d": "Am schnellsten ist nicht immer am besten. Der sofortige Start über die Riesenfaser ist ungeschickt, und die Fliege überschlägt sich oft beim Abheben. Nähert sich eine Bedrohung langsamer, bevorzugt eine Fliege einen langsameren Start, bei dem sie zuerst die Flügel hebt und dann ruhig davonfliegt. Ihr Gehirn wählt zwischen beiden, je nachdem, wie schnell die Bedrohung im Blickfeld wächst.",
+        "classroom": "Messen Sie die Reaktionszeit von Menschen mit einem Lineal: Eine Person hält es, die andere wartet mit offenen Fingern an der Nullmarke und fängt es, wenn es fällt. Ein Fang bei 15 cm bedeutet etwa 175 ms. Jedes Paar fängt fünfmal und bildet den Mittelwert. Vergleichen Sie dann die Klasse mit den 30 ms der Fliege in der Lektion und fragen Sie, wohin die zusätzliche Zeit geht."
       },
       "neurons": {
         "title": "Wie viele Neuronen hat das Gehirn einer Fruchtfliege?",
         "short": "Etwa 140.000. 2024 wurde jedes einzelne davon im Gehirn einer einzigen erwachsenen Fruchtfliege kartiert, samt mehr als 50 Millionen Synapsen dazwischen.",
         "a": "Das Gehirn einer Fruchtfliege ist kleiner als ein Mohnkorn und enthält etwa 140.000 Neuronen. Ein menschliches Gehirn hat mehrere hunderttausendmal so viele. Trotzdem kann die Fliege damit fliegen, Futter finden, Düfte lernen und einer Klatsche entkommen.",
-        "b": "Eine vollständige Karte eines Nervensystems, mit jedem Neuron und jeder Synapse, heißt Konnektom. Die Fruchtfliege ist eines von sehr wenigen Tieren, deren ganzes Gehirn so kartiert wurde. Die WiredMind-Lektionen laufen auf einer anderen, späteren Karte: dem Konnektom von Gehirn und Bauchmark einer männlichen Fliege, und jede Lektion nutzt einen Schaltkreis aus 3.000 bis 4.500 seiner Neuronen."
+        "b": "Eine vollständige Karte eines Nervensystems, mit jedem Neuron und jeder Synapse, heißt Konnektom. Die Fruchtfliege ist eines von sehr wenigen Tieren, deren ganzes Gehirn so kartiert wurde. Die WiredMind-Lektionen laufen auf einer anderen, späteren Karte: dem Konnektom von Gehirn und Bauchmark einer männlichen Fliege, und jede Lektion nutzt einen Schaltkreis aus 3.000 bis 4.500 seiner Neuronen.",
+        "c": "Die Kartierung dauerte Jahre. Forschende schnitten das Gehirn einer Fliege in etwa 7.000 Scheiben, jede viel dünner als ein Bakterium, fotografierten jede Scheibe mit einem Elektronenmikroskop und verfolgten mithilfe von KI jede Zelle von Scheibe zu Scheibe. Hunderte Forschende und Freiwillige prüften und korrigierten diese Nachverfolgung danach von Hand, in einem Projekt namens FlyWire.",
+        "d": "Die Karte ordnet die Neuronen der Fliege in mehr als 8.000 Zelltypen. Die meisten kommen als passendes Paar vor, eines auf jeder Seite des Gehirns, und viele Typen bestehen nur aus wenigen Zellen, deshalb lässt sich das Gehirn einer Fliege leicht mit dem einer anderen vergleichen. Die Karte zeigt, welche Zelle mit welcher verbunden ist und wie viele Synapsen sie verbinden. Sie zeigt nicht, wie stark jedes Signal in der lebenden Fliege ist oder wie es sich beim Lernen verändert.",
+        "classroom": "Schreiben Sie die Zahlen nebeneinander an die Tafel: Eine Fruchtfliege hat etwa 140.000 Neuronen, eine Honigbiene etwa 1 Million, eine Maus etwa 70 Millionen und ein Mensch etwa 86 Milliarden. Fragen Sie, was eine Fliege mit so wenigen schafft und was die zusätzlichen Neuronen einem größeren Tier bringen könnten."
       }
-    }
+    },
+    "classroomTitle": "So setzen Sie es im Unterricht ein"
   },
   "teachers": {
     "meta": {
@@ -1055,7 +1074,67 @@
       "journeyNote": "Körper und Gehirn stammen von zwei verschiedenen Fliegen und werden zusammen in ihrer wahren Größe gezeigt. Sagen Sie das der Klasse.",
       "predictTitle": "Die Vermutung",
       "predictHow": "Vor dem Schritt mit dem Stummschalten wählen die Schülerinnen und Schüler, was ihrer Meinung nach passiert. Lassen Sie zuerst per Handzeichen abstimmen. Nichts wird bewertet, und eine falsche Vermutung kostet nichts.",
-      "predictExpected": "Erwartete Antwort"
+      "predictExpected": "Erwartete Antwort",
+      "prepTitle": "Vor dem Unterricht: ein Check in 10 Minuten",
+      "prep": {
+        "run": "Öffnen Sie die Adresse der Lektion auf dem Computer, von dem aus Sie projizieren, und spielen Sie sie einmal von Anfang bis Ende durch. Das dauert etwa zehn Minuten, und danach kennen Sie jeden Bildschirm, den Ihre Klasse sehen wird.",
+        "classMode": "Schalten Sie „{classMode}“ mit dem bildschirmförmigen Knopf über dem Gehirn ein. Text und Knöpfe werden für den Beamer größer, und die Adresse endet auf ?mode=class, sodass Sie sie so als Lesezeichen speichern können.",
+        "network": "Testen Sie die Lektion auf dem Handy einer Schülerin oder eines Schülers im Schulnetz. Der Schaltkreis wird beim ersten Öffnen einer Lektion geladen, öffnen Sie sie also einige Minuten vor dem Unterricht auf dem Beamer-Computer.",
+        "print": "Drucken Sie ein Arbeitsblatt pro Paar aus, und schreiben Sie die Adresse der Lektion an die Tafel oder schicken Sie sie in die Klassengruppe.",
+        "language": "Alle können im Sprachmenü oben auf der Seite ihre eigene Sprache wählen, sodass eine gemischte Klasse nebeneinander arbeiten kann."
+      },
+      "clickTitle": "Schritt für Schritt in der App",
+      "clickLead": "Was die Klasse der Reihe nach sieht und was zu drücken ist. Die Namen in Anführungszeichen sind die Namen der Knöpfe auf dem Bildschirm.",
+      "click": {
+        "story": "Die Lektion beginnt mit einem kurzen Comic. Drücken Sie „{next}“, um weiterzublättern, oder „{skipStory}“, wenn die Klasse ihn schon gelesen hat.",
+        "zoom": "Dann kommt der Zoom, von der ganzen Fliege bis zu einem Neuron. Drücken Sie auf jeder Ebene „{zoomIn}“, stellen Sie die Frage dieser Ebene aus diesem Leitfaden und drücken Sie dann „{startMission}“.",
+        "read": "Drücken Sie vor dem ersten Schritt den „?“-Knopf über dem Gehirn. Seine vier kurzen Bildschirme erklären, was die Linien, die Farben und die Knöpfe bedeuten. Lesen Sie sie einmal laut vor, dann kann die Klasse den Bildschirm selbst lesen.",
+        "steps": "Jeder Schritt sagt, welcher Knopf zu drücken ist, und dieser Knopf leuchtet unten auf dem Bildschirm. Die anderen Knöpfe bleiben bis zum freien Spiel gesperrt, sodass niemand aus Versehen vorspringt.",
+        "predict": "Vor dem Schritt mit dem Stummschalten wählen die Schülerinnen und Schüler, was ihrer Meinung nach passieren wird. Der Knopf erscheint erst nach der Wahl, sodass sich alle auf eine Vermutung festlegen.",
+        "question": "Nach dem letzten Schritt kommt „{question}“. Eine falsche Antwort wird nicht als falsch markiert: Die Lektion bittet darum, eine andere zu versuchen, also lassen Sie die Paare diskutieren, bevor sie wählen.",
+        "free": "Dann schaltet „{freePlay}“ alle Knöpfe frei. „{speed}“ verlangsamt das Signal, und „{stepMode}“ hält nach jeder feuernden Zellgruppe an, die klarste Art, die Reihenfolge am Beamer zu zeigen. Die Übungen unter dem Gehirn haben ihre Antworten hinter „{showAnswer}“.",
+        "share": "„{share}“ kopiert einen Link, der den Durchlauf einer Schülerin oder eines Schülers Druck für Druck wiederholt. Verlangen Sie ihn als Hausaufgabe und öffnen Sie ihn, um genau zu sehen, was gemacht wurde.",
+        "lost": "Verloren? „{again}“ führt zurück zu Schritt 1, der Lupen-Knopf öffnet den Zoom erneut, und der „?“-Knopf öffnet die Erklärung zum Bildschirm erneut."
+      },
+      "shortTitle": "Wenn die Zeit knapp ist",
+      "short": {
+        "twenty": {
+          "title": "Eine Version für 20 Minuten",
+          "text": "Stellen Sie die Einstiegsfrage (3 Min.). Spielen Sie „{showMe}“ auf dem gemeinsamen Bildschirm ab und halten Sie vor der Frage der Lektion an (7 Min.). Lassen Sie per Handzeichen über die Frage abstimmen und lösen Sie dann auf (5 Min.). Schließen Sie mit einer Diskussionsfrage und einer Fehlvorstellung aus diesem Leitfaden ab (5 Min.)."
+        },
+        "noDevices": {
+          "title": "Ohne Geräte für die Klasse",
+          "text": "Führen Sie die ganze Lektion von Ihrem eigenen Bildschirm aus. Vor jedem Druck ruft die Klasse eine Vorhersage, und jedes Mal kommt jemand anderes nach vorn und drückt den Knopf. Die Paare füllen beim Zuschauen das Arbeitsblatt aus."
+        },
+        "homework": {
+          "title": "Als Hausaufgabe",
+          "text": "Die Schülerinnen und Schüler öffnen die Lektion zu Hause, schließen sie ab und schicken Ihnen den Link, den sie über „{share}“ bekommen, zusammen mit dem Arbeitsblatt. Beginnen Sie die nächste Stunde, indem Sie einen Durchlauf projizieren und besprechen."
+        }
+      },
+      "troubleTitle": "Wenn etwas nicht klappt",
+      "trouble": {
+        "blank": {
+          "problem": "Das Gehirn erscheint nicht.",
+          "fix": "Die Grafik des Browsers (WebGL) ist ausgeschaltet, oft durch eine Schuleinstellung. Öffnen Sie die Lektion in einem anderen Browser oder auf einem Handy."
+        },
+        "slow": {
+          "problem": "Die Lektion lädt langsam.",
+          "fix": "Beim ersten Besuch wird der Schaltkreis heruntergeladen. Öffnen Sie die Lektion vor dem Unterricht auf dem Beamer-Computer, danach öffnet sie schneller."
+        },
+        "fast": {
+          "problem": "Es geht zu schnell, um mitzukommen.",
+          "fix": "Die Lektion läuft bereits in Zeitlupe. Stellen Sie im freien Spiel „{speed}“ auf die langsamste Stufe oder schalten Sie „{stepMode}“ ein."
+        },
+        "ahead": {
+          "problem": "Die Klasse hastet durch und verpasst das Wesentliche.",
+          "fix": "Lassen Sie die Paare vor jedem Druck eine Vorhersage auf das Arbeitsblatt schreiben, und prüfen Sie sie beim Herumgehen. Nichts bewegt sich, bevor gedrückt wird, die Lektion wartet also."
+        },
+        "phone": {
+          "problem": "Handybildschirme wirken klein.",
+          "fix": "Drehen Sie das Handy quer, ziehen Sie das Gehirn, um es zu drehen, und zoomen Sie mit zwei Fingern. Oder lassen Sie jedes Paar ein Tablet oder einen Laptop teilen."
+        }
+      },
+      "backgroundTitle": "Hintergrund für Lehrkräfte"
     },
     "worksheet": {
       "eyebrow": "Arbeitsblatt · Lektion {number}",
@@ -1133,7 +1212,12 @@
           "circuit": "Der Duft kommt bei den orangefarbenen Zellen an. Welche Farbe erreicht er wohl zuletzt?",
           "neuron": "Der Punkt ist ein einzelner Impuls. Wie könnte eine einzige Zelle dem Rest des Gehirns von einem Duft berichten?"
         },
-        "predictWhy": "Sind die Duftsortierer stumm, kommt der Duft trotzdem hinein: Orange und Gelb leuchten auf, aber kein Muster erreicht die pinkfarbenen Gedächtnisleser."
+        "predictWhy": "Sind die Duftsortierer stumm, kommt der Duft trotzdem hinein: Orange und Gelb leuchten auf, aber kein Muster erreicht die pinkfarbenen Gedächtnisleser.",
+        "background": {
+          "a": "Eine Fruchtfliege riecht mit Rezeptorneuronen auf ihren Antennen und auf zwei kleinen Organen nahe dem Mund. Jedes dieser Neuronen trägt eine Hauptart von Duftrezeptor, und die Fliege hat etwa 50 Arten. Alle Neuronen mit demselben Rezeptor schicken ihre Axone zum selben kleinen Knäuel aus Synapsen im Antennallobus, einem sogenannten Glomerulus. So kommt ein Geruch als Muster aktiver Glomeruli im Gehirn an, ganz ähnlich wie im Riechkolben eines Säugetiers.",
+          "b": "Projektionsneuronen tragen dieses Muster weiter zum Pilzkörper, der auf jeder Seite des Gehirns etwa 2.000 Kenyon-Zellen enthält. Jede Kenyon-Zelle hört auf eine Handvoll fast zufällig ausgewählter Projektionsneuronen, und nur ein kleiner Teil der Kenyon-Zellen feuert bei einem bestimmten Geruch. Dieser spärliche Code hält ähnliche Gerüche auseinander. Eine kleine Gruppe von Ausgangsneuronen, etwa 20 Typen, liest die Kenyon-Zellen aus und lenkt die Fliege zu einem Geruch hin oder von ihm weg.",
+          "c": "Gelernt wird dort, wo Kenyon-Zellen auf Ausgangsneuronen treffen. Kommt ein Geruch zusammen mit Zucker oder einem Stromschlag, schütten Dopaminneuronen Dopamin an diesen Synapsen aus und ändern ihre Stärke, sodass derselbe Geruch die Ausgangsneuronen später anders antreibt. Deshalb ist der Pilzkörper ein klassisches Modell des Gedächtnisses. Die Lektion zeigt den Weg, den dieses Gedächtnis nutzt, aber ihr Modell hat kein Dopamin, und seine Synapsen ändern sich nie."
+        }
       },
       "compass": {
         "goal": "Die Schülerinnen und Schüler erkennen, dass ein Ring aus Neuronen die Blickrichtung der Fliege als einen einzigen Fleck von Aktivität festhält und dass die Hemmung durch die Ringneuronen diesen Fleck an seinem Platz hält.",
@@ -1193,7 +1277,12 @@
           "circuit": "Diese Zellen bilden einen Ring. Warum könnte ein Ring eine gute Form für einen Kompass sein?",
           "neuron": "Das ist eine Richtungszelle. Wenn sie feuert: Was sagt sie wohl darüber, wohin die Fliege schaut?"
         },
-        "predictWhy": "Die Richtungszellen feuern weiter, also verschwindet der Leuchtfleck nicht. Ohne Landmarken, die ihn festhalten, rutscht er von seinem Platz und wandert umher."
+        "predictWhy": "Die Richtungszellen feuern weiter, also verschwindet der Leuchtfleck nicht. Ohne Landmarken, die ihn festhalten, rutscht er von seinem Platz und wandert umher.",
+        "background": {
+          "a": "Der Kompass der Fliege sitzt im Zentralkomplex, in der Mitte des Gehirns. Seine Richtungszellen, die E-PG-Neuronen, empfangen ihre Eingänge im Ellipsoidkörper, einer Struktur in Form eines Donuts. In jedem Moment ist nur eine Gruppe benachbarter Richtungszellen aktiv, ein „Fleck“ aus Aktivität, und wo dieser Fleck auf dem Ring sitzt, steht für die Richtung, in die die Fliege schaut. Johannes Seelig und Vivek Jayaraman beobachteten 2015 zum ersten Mal, wie sich der Fleck in einer lebenden Fliege bewegt.",
+          "b": "Drehen verschiebt den Fleck. Drehneuronen, die P-EN-Neuronen, bekommen ein Signal über die eigene Drehung der Fliege und sind mit Richtungszellen verbunden, die eine Position weiter auf dem Ring liegen. So schiebt eine Drehung nach links den Fleck in die eine Richtung und eine Drehung nach rechts in die andere. Die Fliege aktualisiert ihre Richtung aus ihrer eigenen Bewegung, so wie man sich mit geschlossenen Augen auf der Stelle drehen kann und trotzdem ungefähr weiß, wohin man schaut.",
+          "c": "Nur Drehungen mitzuzählen häuft Fehler an, deshalb korrigiert das Sehen. Ringneuronen bringen visuelle Information, etwa wo die Sonne oder eine helle Kante ist, in den Ellipsoidkörper. Sie hemmen die Richtungszellen und heften den Fleck so an die Welt. Fallen sie weg, driftet der Fleck, und genau das zeigt der Schritt mit dem Stummschalten in der Lektion. Säugetiere haben ein ähnliches System: die Kopfrichtungszellen, die in den 1980er-Jahren bei Ratten entdeckt wurden."
+        }
       },
       "escape": {
         "goal": "Die Schülerinnen und Schüler verfolgen einen Reflex von den Augen bis zu den Beinmuskeln in etwa 30 Millisekunden und zeigen, dass die schnelle Flucht an einem einzigen Glied hängt: der Riesenfaser.",
@@ -1253,7 +1342,12 @@
           "circuit": "Hunderte blaue Zellen und nur zwei rote Linien, eine auf jeder Seite. Was fällt euch an dem Weg auf?",
           "neuron": "Diese eine Zelle ist ungewöhnlich dick. Warum hilft eine dicke Leitung bei einer schnellen Flucht?"
         },
-        "predictWhy": "Die Annäherungsneuronen feuern weiter, die Fliege sieht die Klatsche also. Ist die Riesenfaser aber stumm, erreicht das Signal die Sprungneuronen nie, und sie bleiben dunkel."
+        "predictWhy": "Die Annäherungsneuronen feuern weiter, die Fliege sieht die Klatsche also. Ist die Riesenfaser aber stumm, erreicht das Signal die Sprungneuronen nie, und sie bleiben dunkel.",
+        "background": {
+          "a": "Die Flucht einer Fliege beginnt in ihren Augen. Sehneuronen wie LC4 und LPLC2 feuern, wenn etwas im Blickfeld schnell größer wird, wie es ein Objekt auf Kollisionskurs tut. Das sind die Annäherungsneuronen der Lektion. Sie sind mit der Riesenfaser verbunden, einem sehr großen Neuron auf jeder Seite des Gehirns, das hinunter ins Bauchmark zieht, das Gegenstück der Fliege zum Rückenmark.",
+          "b": "Die Riesenfaser gibt ihr Signal vor allem über Gap Junctions weiter, elektrische Synapsen, durch die Strom fast ohne Verzögerung direkt von einer Zelle in die nächste fließt. Sie treibt das Motoneuron des Sprungmuskels im Bein an und über ein weiteres Neuron die Flugmuskeln, sodass ein Spike in der Riesenfaser die Fliege innerhalb weniger Millisekunden abheben lässt. Auch ihre Dicke zählt: Eine breitere Faser leitet ihr Signal schneller.",
+          "c": "Fliegen haben zwei Fluchtwege. Wenn Zeit ist, hebt eine Fliege zuerst die Flügel und startet dann stabil. Ist die Bedrohung sehr nah, feuert die Riesenfaser, und die Fliege startet sofort, weniger stabil, aber früher. Forschende zeigten das 2014, indem sie Tausende Starts mit Hochgeschwindigkeitskameras filmten. Die Lektion bildet nur den schnellen Weg über die Riesenfaser ab."
+        }
       }
     }
   },

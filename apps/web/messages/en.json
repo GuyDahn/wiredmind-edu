@@ -1505,39 +1505,58 @@
         "title": "How do flies smell?",
         "short": "A fly smells mainly with its two antennae. Smell receptors on them fire when an odor lands, and the signal travels into the brain to be sorted.",
         "a": "A fly has no nose. It smells mainly with its two antennae, which are covered in tiny hairs, and inside each hair sit smell receptors: nerve cells that fire when the right odor molecule lands on them. A fruit fly has about 50 kinds of receptor, and each kind answers to its own set of smells. That mix of signals is how the fly tells one smell from another.",
-        "b": "The receptors send their signal to the antennal lobe, the first stop for smells in the brain. There, all the receptors of one kind meet in the same spot, so a smell becomes a pattern of active spots. Projection neurons carry that pattern deeper, to the mushroom body, where the fly links smells to good and bad experiences."
+        "b": "The receptors send their signal to the antennal lobe, the first stop for smells in the brain. There, all the receptors of one kind meet in the same spot, so a smell becomes a pattern of active spots. Projection neurons carry that pattern deeper, to the mushroom body, where the fly links smells to good and bad experiences.",
+        "c": "Flies smell for more than food. Some of their sensors pick up carbon dioxide, which flies avoid, and others pick up pheromones, chemical signals from other flies. A few smells are wired to a fixed reaction: geosmin, the smell of a harmful mold, makes a fly turn away from the very first time. Most smells are different. Whether a fly goes toward one depends on what came with it before, and that is learned.",
+        "d": "Smell works much the same way in people. We have about 400 kinds of smell receptor instead of 50, but here too all the cells with one kind of receptor meet in one place, in the olfactory bulb, so a smell becomes a pattern. That is one reason scientists study the fly: its brain is small and fully mapped, and it handles smell the way much bigger brains do.",
+        "classroom": "A five-minute warm-up: give pairs three scents, such as coffee, lemon, and vanilla, and ask them to describe each without naming it. Then ask how a brain could tell the three apart with only 50 kinds of sensor. Students usually arrive at the idea of a pattern across many sensors, which is exactly what the lesson shows."
       },
       "memory": {
         "title": "Do flies have memories?",
         "short": "Yes. A fruit fly can learn that a smell means food or danger and remember it for hours or days. The memory forms in the mushroom body.",
         "a": "In experiments, flies that meet a smell together with sugar later walk toward that smell, and flies that meet it with a mild electric shock avoid it. They have learned, and they can remember it for hours, sometimes for days.",
-        "b": "The learning happens in the mushroom body. About 2,000 Kenyon cells on each side of the brain give every smell its own pattern, and output neurons read that pattern. When a smell comes with a reward or a punishment, the synapses between the two groups change strength. Scientists think that change is the memory. The WiredMind lesson shows this pathway, but nothing in it learns: its connections never change."
+        "b": "The learning happens in the mushroom body. About 2,000 Kenyon cells on each side of the brain give every smell its own pattern, and output neurons read that pattern. When a smell comes with a reward or a punishment, the synapses between the two groups change strength. Scientists think that change is the memory. The WiredMind lesson shows this pathway, but nothing in it learns: its connections never change.",
+        "c": "Fly memories come in different lengths. One training session gives a memory that fades within about a day. Several sessions with breaks between them give a long-term memory that lasts for days, and it forms only if the neurons make new proteins, just as long-term memory does in mammals. The same rule holds in school: practice spread out over time lasts longer than cramming.",
+        "d": "Much of what we know about the genes of memory began with flies. In the 1970s, researchers found mutant flies that could not learn a smell. One of them, named dunce, lacked an enzyme in a chemical signaling pathway that our own neurons use too. Flies also forget on purpose: dopamine signals can weaken an old memory when something new is learned.",
+        "classroom": "Ask the class to design the experiment: how would you prove that a fly remembers a smell? Most groups arrive at the real one. Pair one smell with sugar, wait, then let the fly choose between that smell and another. Then ask what the control group needs, and why the two smells are swapped between groups."
       },
       "direction": {
         "title": "How do flies know which way they are facing?",
         "short": "A fly keeps an internal compass: a ring of neurons where one patch of activity marks its heading. Turns move the patch, and landmarks hold it steady.",
         "a": "In the middle of a fly’s brain, a set of compass neurons is wired in a ring. At any moment only one patch of them is active, and where that patch sits on the ring stands for the direction the fly is facing. Scientists first watched this patch move in a living fly’s brain in 2015.",
-        "b": "When the fly turns, turn neurons push the patch around the ring. That alone would slowly go wrong, so the fly also uses what it sees: ring neurons bring in landmarks such as the sun and hold the patch in place. The compass is not magnetic. It is a pattern of activity that the fly keeps up to date, and in the dark it slowly drifts."
+        "b": "When the fly turns, turn neurons push the patch around the ring. That alone would slowly go wrong, so the fly also uses what it sees: ring neurons bring in landmarks such as the sun and hold the patch in place. The compass is not magnetic. It is a pattern of activity that the fly keeps up to date, and in the dark it slowly drifts.",
+        "c": "Many insects steer by the sky. They can see polarized light, a pattern across the blue sky that shows where the sun is even when a cloud hides it. A fly’s compass takes in that pattern and the position of bright objects, and lets the fly hold a straight line over long distances, for example when it flies off to look for new food.",
+        "d": "Mammals have a compass too. In rats, head-direction cells each fire when the head points one particular way, and together they behave much like the fly’s ring: turns move the activity along, landmarks hold it steady, and in the dark it drifts. The fly’s version is the clearest example, because there the ring is a real ring of cells you can see.",
+        "classroom": "Try it with the class: a volunteer closes their eyes, turns around three times on the spot, and points at the door. Most miss by a lot. Then they try again with their eyes open. That is the lesson in one minute: counting your own turns slowly goes wrong, and landmarks put it right."
       },
       "swat": {
         "title": "Why are flies so hard to swat?",
         "short": "A fly sees the swatter coming early, and a fast escape circuit launches it into the air in a few hundredths of a second, before the swatter lands.",
         "a": "Three things work in the fly’s favor. Its eyes cover almost the whole space around it, so it is hard to sneak up from behind. Its vision is faster than ours, so a hand looks slow to it. And it has neurons with one job: they fire when something grows quickly in view, the way a swatter does as it comes closer.",
-        "b": "Those looming neurons connect to the giant fiber, a very thick nerve cell that runs from the brain down to the neurons that drive the jumping legs. A thick fiber carries its signal fast, so the order to jump arrives almost at once. When it has a moment, a fly first shifts its legs so the jump carries it away from the swatter. In an emergency, the giant fiber can launch it at once."
+        "b": "Those looming neurons connect to the giant fiber, a very thick nerve cell that runs from the brain down to the neurons that drive the jumping legs. A thick fiber carries its signal fast, so the order to jump arrives almost at once. When it has a moment, a fly first shifts its legs so the jump carries it away from the swatter. In an emergency, the giant fiber can launch it at once.",
+        "c": "High-speed films show how that planning works. Within about 200 ms of seeing a threat, a fly sets its legs according to where the threat comes from: from the front, it leans back and jumps backward; from one side, it leans the other way. Michael Dickinson’s lab showed this in 2008. So if you want to catch a fly, aim a little ahead of it, where it is about to go.",
+        "d": "Flies are not the only animals with a giant neuron for escape. Squid and crayfish have them too, for the same reason: a thicker fiber carries its signal faster. The squid’s giant axon is so wide that scientists could slide a thin wire inside it, and in the 1950s that let them work out how a nerve impulse travels.",
+        "classroom": "Project the lesson’s escape step at the slowest speed, with step-by-step playback on. Ask students to count the groups of cells the signal passes from eye to leg, and to write them in order. Then ask how many stages they think the same path has in a person, and why it would take longer."
       },
       "reaction": {
         "title": "How fast is a fly’s reaction time?",
         "short": "A fly’s fastest escape jump starts a few hundredths of a second after danger looms. A person needs about a quarter of a second just to react.",
         "a": "When something looms toward a fly, the signal runs from its eyes to its leg muscles in tens of milliseconds. A millisecond is a thousandth of a second. In the WiredMind lesson, the jump neurons fire about 30 ms after the swatter appears. That figure comes from a simple model, not from a recording of a fly, but it is the right order of size. A person takes around 250 ms just to react to a flash of light.",
-        "b": "The speed comes from the wiring. The path is short: looming neurons, then the giant fiber, then the jump neurons. The giant fiber is unusually thick, which makes its signal travel fast. And in a real fly it hands the signal on through electrical synapses, direct channels between cells with almost no delay."
+        "b": "The speed comes from the wiring. The path is short: looming neurons, then the giant fiber, then the jump neurons. The giant fiber is unusually thick, which makes its signal travel fast. And in a real fly it hands the signal on through electrical synapses, direct channels between cells with almost no delay.",
+        "c": "Why are people slower? Our signal takes a longer road: from the eyes through several brain areas that recognize what is happening and decide what to do, then down the spinal cord to muscles much farther away. Most of our synapses are chemical, and each one adds a short delay. The fly’s fast escape skips almost all of that: few cells, short distances, and direct electrical connections.",
+        "d": "Fastest is not always best. The giant fiber’s instant takeoff is clumsy, and the fly often tumbles as it leaves. When a threat comes more slowly, a fly prefers a slower takeoff in which it raises its wings first and flies off steadily. Its brain picks between the two depending on how fast the threat grows in view.",
+        "classroom": "Measure human reaction time with a ruler: one student holds it, the other waits with open fingers at the zero mark and catches it as it falls. A catch at 15 cm means about 175 ms. Each pair takes five catches and averages them, then compare the class with the fly’s 30 ms in the lesson and ask where the extra time goes."
       },
       "neurons": {
         "title": "How many neurons does a fruit fly brain have?",
         "short": "About 140,000. In 2024 scientists finished mapping every one of them in one adult fruit fly’s brain, with more than 50 million synapses between them.",
         "a": "A fruit fly’s brain is smaller than a poppy seed and holds about 140,000 neurons. A human brain has hundreds of thousands of times more. Even so, the fly’s brain lets it fly, find food, learn smells, and escape a swatter.",
-        "b": "A complete map of a nervous system, with every neuron and every synapse, is called a connectome. The fruit fly is one of very few animals whose whole brain has been mapped this way. The WiredMind lessons run on a different, later map: the connectome of one male fly’s brain and nerve cord, and each lesson uses a circuit of 3,000 to 4,500 of its neurons."
+        "b": "A complete map of a nervous system, with every neuron and every synapse, is called a connectome. The fruit fly is one of very few animals whose whole brain has been mapped this way. The WiredMind lessons run on a different, later map: the connectome of one male fly’s brain and nerve cord, and each lesson uses a circuit of 3,000 to 4,500 of its neurons.",
+        "c": "Mapping took years. Scientists cut one fly’s brain into about 7,000 slices, each far thinner than a bacterium, photographed every slice with an electron microscope, and used AI to trace each cell from slice to slice. Hundreds of researchers and volunteers then checked and corrected the tracing by hand, in a project called FlyWire.",
+        "d": "The map sorts the fly’s neurons into more than 8,000 cell types. Most come in matching pairs, one on each side of the brain, and many types have only a few cells, which makes one fly brain easy to compare with another. The map shows which cell connects to which and how many synapses join them. It does not show how strong each signal is in life, or how it changes as the fly learns.",
+        "classroom": "Put the numbers side by side on the board: a fruit fly has about 140,000 neurons, a honeybee about 1 million, a mouse about 70 million, and a person about 86 billion. Ask what a fly manages to do with so few, and what the extra neurons might buy a bigger animal."
       }
-    }
+    },
+    "classroomTitle": "Use it in class"
   },
   "teachers": {
     "meta": {
@@ -1614,7 +1633,67 @@
       "journeyNote": "The body and the brain come from two different flies, shown together at their true sizes. Say so to the class.",
       "predictTitle": "The prediction",
       "predictHow": "Before the silence step, students pick what they think will happen. Take a show of hands first. Nothing is scored, and a wrong guess costs nothing.",
-      "predictExpected": "Expected answer"
+      "predictExpected": "Expected answer",
+      "prepTitle": "Before class: a 10-minute check",
+      "prep": {
+        "run": "Open the lesson address on the computer you will project from, and run it once from start to finish. It takes about ten minutes, and afterwards you will know every screen your students will see.",
+        "classMode": "Turn on “{classMode}” with the screen-shaped button above the brain. Text and buttons grow for a projector, and the address ends in ?mode=class, so you can bookmark it that way.",
+        "network": "Check the lesson on one student phone over the school network. The circuit downloads the first time a lesson opens, so open it on the projector computer a few minutes before class.",
+        "print": "Print one worksheet per pair, and write the lesson address on the board or send it to the class group.",
+        "language": "Each student can pick their own language in the language menu at the top of the page, so a mixed class can work side by side."
+      },
+      "clickTitle": "Step by step in the app",
+      "clickLead": "What students see, in order, and what to press. The names in quotes are the names of the buttons on screen.",
+      "click": {
+        "story": "The lesson opens on a short comic. Press “{next}” to turn the panels, or “{skipStory}” if the class has already read it.",
+        "zoom": "Then comes the zoom, from the whole fly down to one neuron. Press “{zoomIn}” at each level, ask that level’s question from this guide, then press “{startMission}”.",
+        "read": "Before the first step, press the “?” button above the brain. Its four short screens explain what the lines, the colors, and the buttons mean. Read them aloud once, and the class can read the screen on its own.",
+        "steps": "Each step says which button to press, and that button glows at the bottom of the screen. The other buttons stay locked until free play, so no one skips ahead by mistake.",
+        "predict": "Before the silence step, students pick what they think will happen. The button appears only once they have chosen, so every student commits to a guess.",
+        "question": "After the last step comes “{question}”. A wrong answer is not marked wrong: the lesson asks students to try another, so let pairs argue before they choose.",
+        "free": "Then “{freePlay}” unlocks every button. “{speed}” slows the signal down, and “{stepMode}” pauses after each group of cells fires, the clearest way to show the order on a projector. The exercises under the brain keep their answers behind “{showAnswer}”.",
+        "share": "“{share}” copies a link that replays a student’s run, press by press. Ask for it as homework, and open it to watch exactly what they did.",
+        "lost": "Lost? “{again}” goes back to step 1, the magnifier button reopens the zoom, and the “?” button reopens the guide to the screen."
+      },
+      "shortTitle": "Short on time",
+      "short": {
+        "twenty": {
+          "title": "A 20-minute version",
+          "text": "Ask the opening question (3 min). Play “{showMe}” on the shared screen and stop before the lesson’s question (7 min). Take a show of hands on the question, then reveal the answer (5 min). Finish with one discussion question and one misconception from this guide (5 min)."
+        },
+        "noDevices": {
+          "title": "No devices for students",
+          "text": "Run the whole lesson from your own screen. Before each press, the class calls out a prediction, and a different student comes up to press the button each time. Pairs fill in the worksheet as they watch."
+        },
+        "homework": {
+          "title": "As homework",
+          "text": "Students open the lesson at home, finish it, and send you the link they get from “{share}”, together with the worksheet. Start the next lesson by projecting one student’s run and discussing it."
+        }
+      },
+      "troubleTitle": "If something goes wrong",
+      "trouble": {
+        "blank": {
+          "problem": "The brain stays blank.",
+          "fix": "The browser’s graphics (WebGL) are switched off, often by a school setting. Open the lesson in another browser or on a phone."
+        },
+        "slow": {
+          "problem": "The lesson loads slowly.",
+          "fix": "The first visit downloads the circuit. Open the lesson on the projector computer before class, and it opens faster after that."
+        },
+        "fast": {
+          "problem": "It moves too fast to follow.",
+          "fix": "The lesson already plays in slow motion. In free play, set “{speed}” to its slowest, or turn on “{stepMode}”."
+        },
+        "ahead": {
+          "problem": "Students rush through and miss the point.",
+          "fix": "Ask pairs to write a prediction on the worksheet before every press, and check it as you walk around. Nothing moves until they press, so the lesson waits for them."
+        },
+        "phone": {
+          "problem": "Phone screens feel small.",
+          "fix": "Turn the phone sideways, drag the brain to turn it, and pinch to zoom. Or let each pair share a tablet or a laptop."
+        }
+      },
+      "backgroundTitle": "Background for the teacher"
     },
     "worksheet": {
       "eyebrow": "Student worksheet · Lesson {number}",
@@ -1694,7 +1773,12 @@
           "circuit": "The smell comes in at the orange cells. Which color do you think it reaches last?",
           "neuron": "The dot is one spike. How could one cell tell the rest of the brain about a smell?"
         },
-        "predictWhy": "With the smell sorters silent, the smell still enters, so orange and yellow light up, but no pattern reaches the pink memory readers."
+        "predictWhy": "With the smell sorters silent, the smell still enters, so orange and yellow light up, but no pattern reaches the pink memory readers.",
+        "background": {
+          "a": "A fruit fly smells with receptor neurons on its antennae and on two small organs near its mouth. Each of these neurons carries one main kind of smell receptor, and the fly has about 50 kinds. All the neurons with the same receptor send their axons to the same small knot of synapses in the antennal lobe, called a glomerulus. So a smell arrives in the brain as a pattern of active glomeruli, much as it does in the olfactory bulb of a mammal.",
+          "b": "Projection neurons carry that pattern on to the mushroom body, which holds about 2,000 Kenyon cells on each side of the brain. Each Kenyon cell listens to a handful of projection neurons picked almost at random, and only a small share of Kenyon cells fire for any one smell. This sparse code keeps similar smells apart. A small set of output neurons, about 20 types, reads the Kenyon cells and pushes the fly toward a smell or away from it.",
+          "c": "Learning happens where Kenyon cells meet output neurons. When a smell comes with sugar or with a shock, dopamine neurons release dopamine onto those synapses and change their strength, so the same smell later drives the output neurons differently. That is why the mushroom body is a classic model of memory. The lesson shows the pathway this memory uses, but its model has no dopamine, and its synapses never change."
+        }
       },
       "compass": {
         "goal": "Students see that a ring of neurons holds the fly’s heading as one patch of activity, and that inhibition from the ring neurons keeps that patch in place.",
@@ -1754,7 +1838,12 @@
           "circuit": "These cells form a ring. Why might a ring be a good shape for a compass?",
           "neuron": "This is one heading cell. If it fires, what do you think it says about where the fly is facing?"
         },
-        "predictWhy": "The heading cells keep firing, so the bump does not vanish. With no landmarks to pin it, it slides off its spot and wanders."
+        "predictWhy": "The heading cells keep firing, so the bump does not vanish. With no landmarks to pin it, it slides off its spot and wanders.",
+        "background": {
+          "a": "The fly’s compass sits in the central complex, in the middle of the brain. Its heading cells, called E-PG neurons, receive their inputs in the ellipsoid body, a structure shaped like a doughnut. At any moment only one group of neighboring heading cells is active, a “bump” of activity, and where the bump sits around the ring stands for the direction the fly is facing. Johannes Seelig and Vivek Jayaraman first watched the bump move in a living fly in 2015.",
+          "b": "Turning moves the bump. Turn neurons, called P-EN neurons, receive a signal about the fly’s own turning and connect to heading cells one place further around the ring, so a turn to the left pushes the bump one way and a turn to the right pushes it the other. The fly updates its heading from its own movement, the way you can turn on the spot with your eyes closed and still roughly know which way you face.",
+          "c": "Counting turns alone builds up errors, so vision corrects it. Ring neurons bring visual information, such as where the sun or a bright edge is, into the ellipsoid body. They inhibit the heading cells, and that pins the bump to the world. Take them away and the bump drifts, which is what the lesson’s silence step shows. Mammals have a similar system: the head-direction cells first found in rats in the 1980s."
+        }
       },
       "escape": {
         "goal": "Students follow a reflex from the eyes to the leg muscles in about 30 milliseconds, and show that the fast escape depends on one link, the giant fiber.",
@@ -1814,7 +1903,12 @@
           "circuit": "Hundreds of blue cells, and just two red lines, one on each side. What do you notice about the route?",
           "neuron": "This one cell is unusually thick. Why would a thick wire help a fast escape?"
         },
-        "predictWhy": "The looming neurons still fire, so the fly sees the swatter, but with the giant fiber silent the signal never reaches the jump neurons, and they stay dark."
+        "predictWhy": "The looming neurons still fire, so the fly sees the swatter, but with the giant fiber silent the signal never reaches the jump neurons, and they stay dark.",
+        "background": {
+          "a": "A fly’s escape starts in its eyes. Visual neurons such as LC4 and LPLC2 fire when something grows quickly in view, which is what an object on a collision course does. These are the lesson’s looming neurons. They connect to the giant fiber, one very large neuron on each side of the brain that runs down into the nerve cord, the fly’s equivalent of a spinal cord.",
+          "b": "The giant fiber hands its signal on mainly through gap junctions, electrical synapses that let current flow straight from one cell into the next with almost no delay. It drives the motor neuron of the jumping leg muscle and, through one more neuron, the flight muscles, so a spike in the giant fiber launches the fly within a few milliseconds. Its thickness matters as well: a wider fiber carries its signal faster.",
+          "c": "Flies have two ways out. When there is time, a fly first raises its wings and then takes off steadily. When the threat is very close, the giant fiber fires and the fly launches at once, less steadily but sooner. Researchers showed this in 2014 by filming thousands of takeoffs at high speed. The lesson models only the fast route, through the giant fiber."
+        }
       }
     }
   },

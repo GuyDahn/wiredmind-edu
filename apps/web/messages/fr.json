@@ -946,39 +946,58 @@
         "title": "Comment les mouches sentent-elles les odeurs ?",
         "short": "Une mouche sent surtout avec ses deux antennes. Leurs récepteurs olfactifs s’activent quand une odeur arrive, et le signal file au cerveau pour être trié.",
         "a": "Une mouche n’a pas de nez. Elle sent surtout avec ses deux antennes, qui sont couvertes de poils minuscules, et chaque poil abrite des récepteurs olfactifs : des cellules nerveuses qui s’activent quand la bonne molécule odorante s’y pose. Une drosophile possède environ 50 sortes de récepteurs, et chaque sorte répond à son propre ensemble d’odeurs. C’est ce mélange de signaux qui permet à la mouche de distinguer une odeur d’une autre.",
-        "b": "Les récepteurs envoient leur signal au lobe antennaire, la première étape des odeurs dans le cerveau. Là, tous les récepteurs d’une même sorte se rejoignent au même endroit, si bien qu’une odeur devient un motif de points actifs. Les neurones de projection portent ce motif plus loin, jusqu’au corps pédonculé, où la mouche associe les odeurs à de bonnes et de mauvaises expériences."
+        "b": "Les récepteurs envoient leur signal au lobe antennaire, la première étape des odeurs dans le cerveau. Là, tous les récepteurs d’une même sorte se rejoignent au même endroit, si bien qu’une odeur devient un motif de points actifs. Les neurones de projection portent ce motif plus loin, jusqu’au corps pédonculé, où la mouche associe les odeurs à de bonnes et de mauvaises expériences.",
+        "c": "Les mouches ne sentent pas seulement la nourriture. Certains de leurs capteurs détectent le dioxyde de carbone, que les mouches évitent, et d’autres captent des phéromones, des signaux chimiques émis par d’autres mouches. Quelques odeurs sont câblées à une réaction fixe : la géosmine, l’odeur d’une moisissure nocive, fait fuir une mouche dès la première fois. La plupart des odeurs sont différentes. Qu’une mouche aille vers l’une d’elles dépend de ce qui l’accompagnait auparavant, et cela s’apprend.",
+        "d": "Chez l’humain, l’odorat fonctionne de façon très semblable. Nous avons environ 400 sortes de récepteurs olfactifs au lieu de 50, mais chez nous aussi toutes les cellules qui portent le même récepteur se rejoignent en un seul endroit, dans le bulbe olfactif, et l’odeur devient un motif. C’est l’une des raisons pour lesquelles les scientifiques étudient la mouche : son cerveau est petit, entièrement cartographié, et il traite les odeurs comme des cerveaux bien plus grands.",
+        "classroom": "Une mise en route de cinq minutes : donnez à chaque binôme trois odeurs, par exemple café, citron et vanille, et demandez de décrire chacune sans la nommer. Demandez ensuite comment un cerveau peut distinguer les trois avec seulement 50 sortes de capteurs. Les élèves arrivent en général à l’idée d’un motif réparti sur de nombreux capteurs, et c’est exactement ce que montre la leçon."
       },
       "memory": {
         "title": "Les mouches ont-elles de la mémoire ?",
         "short": "Oui. Une drosophile apprend qu’une odeur annonce nourriture ou danger et s’en souvient des jours. Ce souvenir se forme dans le corps pédonculé.",
         "a": "Dans les expériences, les mouches qui rencontrent une odeur avec du sucre marchent ensuite vers cette odeur, et celles qui la rencontrent avec un léger choc électrique l’évitent. Elles ont appris, et elles peuvent s’en souvenir pendant des heures, parfois des jours.",
-        "b": "L’apprentissage a lieu dans le corps pédonculé. Environ 2 000 cellules de Kenyon de chaque côté du cerveau donnent à chaque odeur son propre motif, et des neurones de sortie lisent ce motif. Quand une odeur arrive avec une récompense ou une punition, la force des synapses entre les deux groupes change. Les scientifiques pensent que ce changement est le souvenir. La leçon WiredMind montre ce trajet, mais rien n’y apprend : ses connexions ne changent jamais."
+        "b": "L’apprentissage a lieu dans le corps pédonculé. Environ 2 000 cellules de Kenyon de chaque côté du cerveau donnent à chaque odeur son propre motif, et des neurones de sortie lisent ce motif. Quand une odeur arrive avec une récompense ou une punition, la force des synapses entre les deux groupes change. Les scientifiques pensent que ce changement est le souvenir. La leçon WiredMind montre ce trajet, mais rien n’y apprend : ses connexions ne changent jamais.",
+        "c": "Les souvenirs des mouches n’ont pas tous la même durée. Une seule séance d’entraînement donne un souvenir qui s’efface en un jour environ. Plusieurs séances espacées de pauses donnent une mémoire à long terme qui dure des jours, et elle ne se forme que si les neurones fabriquent de nouvelles protéines, exactement comme la mémoire à long terme des mammifères. La même règle vaut à l’école : réviser en étalant dans le temps tient plus longtemps que bachoter la veille.",
+        "d": "Une grande partie de ce que l’on sait sur les gènes de la mémoire a commencé avec les mouches. Dans les années 1970, des chercheurs ont trouvé des mouches mutantes incapables d’apprendre une odeur. L’une d’elles, baptisée dunce, n’avait pas une enzyme d’une voie de signalisation chimique que nos propres neurones utilisent aussi. Les mouches oublient aussi activement : des signaux de dopamine peuvent affaiblir un ancien souvenir quand quelque chose de nouveau est appris.",
+        "classroom": "Demandez à la classe de concevoir l’expérience : comment prouver qu’une mouche se souvient d’une odeur ? La plupart des groupes arrivent à la vraie. On associe une odeur à du sucre, on attend, puis on laisse la mouche choisir entre cette odeur et une autre. Demandez ensuite ce qu’il faut au groupe témoin, et pourquoi on échange les deux odeurs d’un groupe à l’autre."
       },
       "direction": {
         "title": "Comment une mouche sait-elle où elle regarde ?",
         "short": "Une mouche garde une boussole interne : un anneau de neurones où une zone active marque son cap. Les virages la déplacent, les repères la maintiennent.",
         "a": "Au milieu du cerveau de la mouche, des neurones de la boussole sont câblés en anneau. À chaque instant, une seule zone d’entre eux est active, et sa position sur l’anneau représente la direction vers laquelle la mouche est tournée. Les scientifiques ont vu cette zone se déplacer dans le cerveau d’une mouche vivante pour la première fois en 2015.",
-        "b": "Quand la mouche tourne, des neurones de rotation poussent la zone active le long de l’anneau. Cela seul finirait par dériver, alors la mouche utilise aussi ce qu’elle voit : des neurones en anneau apportent des repères comme le soleil et maintiennent la zone en place. La boussole n’est pas magnétique. C’est un motif d’activité que la mouche tient à jour, et dans le noir elle dérive lentement."
+        "b": "Quand la mouche tourne, des neurones de rotation poussent la zone active le long de l’anneau. Cela seul finirait par dériver, alors la mouche utilise aussi ce qu’elle voit : des neurones en anneau apportent des repères comme le soleil et maintiennent la zone en place. La boussole n’est pas magnétique. C’est un motif d’activité que la mouche tient à jour, et dans le noir elle dérive lentement.",
+        "c": "Beaucoup d’insectes se guident sur le ciel. Ils voient la lumière polarisée, un motif qui s’étend sur le ciel bleu et indique où se trouve le soleil même quand un nuage le cache. La boussole de la mouche intègre ce motif et la position des objets lumineux, ce qui lui permet de garder une ligne droite sur de longues distances, par exemple quand elle part chercher une nouvelle source de nourriture.",
+        "d": "Les mammifères ont aussi une boussole. Chez le rat, chaque cellule de direction de la tête s’active quand la tête pointe dans une direction précise, et ensemble elles se comportent comme l’anneau de la mouche : les rotations déplacent l’activité, les repères la maintiennent, et dans le noir elle dérive. La version de la mouche est l’exemple le plus clair, parce que l’anneau y est un vrai anneau de cellules que l’on peut voir.",
+        "classroom": "Essayez avec la classe : un ou une volontaire ferme les yeux, tourne trois fois sur place et montre la porte du doigt. La plupart se trompent de beaucoup. Puis on recommence les yeux ouverts. C’est la leçon en une minute : compter ses propres rotations dérape peu à peu, et les repères corrigent l’erreur."
       },
       "swat": {
         "title": "Pourquoi les mouches sont-elles si dures à attraper ?",
         "short": "La mouche voit la tapette arriver très tôt, et un circuit de fuite rapide la fait décoller en quelques centièmes de seconde, avant que le coup ne tombe.",
         "a": "Trois choses jouent en faveur de la mouche. Ses yeux couvrent presque tout l’espace autour d’elle, il est donc difficile de l’approcher par derrière. Sa vision est plus rapide que la nôtre, et une main lui paraît lente. Et elle possède des neurones qui n’ont qu’une tâche : s’activer quand quelque chose grossit vite dans son champ de vision, comme une tapette qui s’approche.",
-        "b": "Ces neurones d’approche sont reliés à la fibre géante, une cellule nerveuse très épaisse qui descend du cerveau jusqu’aux neurones qui commandent les pattes du saut. Une fibre épaisse transmet vite son signal, et l’ordre de sauter arrive presque aussitôt. Quand elle en a le temps, la mouche replace d’abord ses pattes pour que le saut l’éloigne de la tapette. En cas d’urgence, la fibre géante peut la lancer aussitôt."
+        "b": "Ces neurones d’approche sont reliés à la fibre géante, une cellule nerveuse très épaisse qui descend du cerveau jusqu’aux neurones qui commandent les pattes du saut. Une fibre épaisse transmet vite son signal, et l’ordre de sauter arrive presque aussitôt. Quand elle en a le temps, la mouche replace d’abord ses pattes pour que le saut l’éloigne de la tapette. En cas d’urgence, la fibre géante peut la lancer aussitôt.",
+        "c": "Des films à haute vitesse montrent comment fonctionne cette préparation. Dans les 200 ms environ qui suivent la vue d’une menace, la mouche place ses pattes selon la direction d’où elle vient : de face, elle se penche en arrière et saute vers l’arrière ; de côté, elle se penche de l’autre côté. Le laboratoire de Michael Dickinson l’a montré en 2008. Pour attraper une mouche, mieux vaut donc viser un peu devant elle, là où elle s’apprête à aller.",
+        "d": "Les mouches ne sont pas les seuls animaux à posséder un neurone géant pour fuir. Les calmars et les écrevisses en ont aussi, pour la même raison : une fibre plus épaisse conduit son signal plus vite. L’axone géant du calmar est si large que des scientifiques ont pu y glisser un fil fin, et dans les années 1950 cela leur a permis de comprendre comment se propage l’influx nerveux.",
+        "classroom": "Projetez l’étape de fuite de la leçon à la vitesse la plus lente, avec la lecture pas à pas. Demandez aux élèves de compter les groupes de cellules que le signal traverse de l’œil à la patte et de les écrire dans l’ordre. Demandez ensuite combien d’étapes le même trajet compte selon eux chez l’humain, et pourquoi il serait plus long."
       },
       "reaction": {
         "title": "Quel est le temps de réaction d’une mouche ?",
         "short": "Le saut de fuite le plus rapide d’une mouche part quelques centièmes de seconde après le danger. Une personne met un quart de seconde rien que pour réagir.",
         "a": "Quand quelque chose fonce sur une mouche, le signal va de ses yeux aux muscles de ses pattes en quelques dizaines de millisecondes. Une milliseconde est un millième de seconde. Dans la leçon WiredMind, les neurones du saut s’activent environ 30 ms après l’apparition de la tapette. Ce chiffre vient d’un modèle simple, pas d’un enregistrement chez une mouche, mais il donne le bon ordre de grandeur. Une personne met environ 250 ms rien que pour réagir à un éclair de lumière.",
-        "b": "La vitesse vient du câblage. Le chemin est court : les neurones d’approche, puis la fibre géante, puis les neurones du saut. La fibre géante est inhabituellement épaisse, ce qui fait voyager vite son signal. Et chez une vraie mouche, elle transmet le signal par des synapses électriques, des canaux directs entre cellules, presque sans délai."
+        "b": "La vitesse vient du câblage. Le chemin est court : les neurones d’approche, puis la fibre géante, puis les neurones du saut. La fibre géante est inhabituellement épaisse, ce qui fait voyager vite son signal. Et chez une vraie mouche, elle transmet le signal par des synapses électriques, des canaux directs entre cellules, presque sans délai.",
+        "c": "Pourquoi sommes-nous plus lents ? Notre signal suit une route plus longue : des yeux à plusieurs régions du cerveau qui reconnaissent ce qui se passe et décident quoi faire, puis le long de la moelle épinière jusqu’à des muscles bien plus éloignés. La plupart de nos synapses sont chimiques, et chacune ajoute un petit délai. La fuite rapide de la mouche saute presque tout cela : peu de cellules, de courtes distances et des connexions électriques directes.",
+        "d": "Le plus rapide n’est pas toujours le meilleur. Le décollage instantané par la fibre géante est maladroit, et la mouche fait souvent la culbute en partant. Quand une menace approche plus lentement, la mouche préfère un décollage plus lent, où elle lève d’abord les ailes puis s’envole de façon stable. Son cerveau choisit entre les deux selon la vitesse à laquelle la menace grossit dans son champ de vision.",
+        "classroom": "Mesurez le temps de réaction humain avec une règle : un élève la tient, l’autre attend les doigts ouverts au niveau du zéro et la rattrape quand elle tombe. Une prise à 15 cm correspond à environ 175 ms. Chaque binôme fait cinq essais et calcule la moyenne, puis comparez la classe aux 30 ms de la mouche dans la leçon et demandez où passe le temps en plus."
       },
       "neurons": {
         "title": "Combien de neurones dans le cerveau d’une drosophile ?",
         "short": "Environ 140 000. En 2024, chacun a été cartographié dans le cerveau d’une seule drosophile adulte, avec plus de 50 millions de synapses qui les relient.",
         "a": "Le cerveau d’une drosophile est plus petit qu’une graine de pavot et contient environ 140 000 neurones. Un cerveau humain en compte des centaines de milliers de fois plus. Pourtant, il permet à la mouche de voler, de trouver à manger, d’apprendre des odeurs et d’échapper à une tapette.",
-        "b": "La carte complète d’un système nerveux, avec chaque neurone et chaque synapse, s’appelle un connectome. La drosophile est l’un des très rares animaux dont le cerveau entier a été cartographié ainsi. Les leçons WiredMind s’appuient sur une autre carte, plus récente : le connectome du cerveau et du cordon nerveux d’une mouche mâle, et chaque leçon utilise un circuit de 3 000 à 4 500 de ses neurones."
+        "b": "La carte complète d’un système nerveux, avec chaque neurone et chaque synapse, s’appelle un connectome. La drosophile est l’un des très rares animaux dont le cerveau entier a été cartographié ainsi. Les leçons WiredMind s’appuient sur une autre carte, plus récente : le connectome du cerveau et du cordon nerveux d’une mouche mâle, et chaque leçon utilise un circuit de 3 000 à 4 500 de ses neurones.",
+        "c": "La cartographie a pris des années. Des scientifiques ont découpé le cerveau d’une mouche en environ 7 000 tranches, chacune bien plus fine qu’une bactérie, ont photographié chaque tranche au microscope électronique, puis ont utilisé l’IA pour suivre chaque cellule d’une tranche à l’autre. Des centaines de chercheurs et de bénévoles ont ensuite vérifié et corrigé ce suivi à la main, dans un projet appelé FlyWire.",
+        "d": "La carte classe les neurones de la mouche en plus de 8 000 types cellulaires. La plupart vont par paires assorties, un de chaque côté du cerveau, et beaucoup de types ne comptent que quelques cellules, ce qui rend facile la comparaison d’un cerveau de mouche avec un autre. La carte montre quelle cellule est reliée à quelle autre et par combien de synapses. Elle ne montre pas la force de chaque signal chez une mouche vivante, ni comment il change quand la mouche apprend.",
+        "classroom": "Écrivez les chiffres côte à côte au tableau : une drosophile a environ 140 000 neurones, une abeille domestique environ 1 million, une souris environ 70 millions et un humain environ 86 milliards. Demandez ce qu’une mouche arrive à faire avec si peu, et ce que les neurones en plus peuvent apporter à un animal plus grand."
       }
-    }
+    },
+    "classroomTitle": "À utiliser en classe"
   },
   "teachers": {
     "meta": {
@@ -1055,7 +1074,67 @@
       "journeyNote": "Le corps et le cerveau viennent de deux mouches différentes, montrées ensemble à leur taille réelle. Dites-le à la classe.",
       "predictTitle": "La prédiction",
       "predictHow": "Avant l’étape où l’on fait taire des cellules, les élèves choisissent ce qui va se passer, à leur avis. Commencez par un vote à main levée. Rien n’est noté, et une mauvaise réponse ne coûte rien.",
-      "predictExpected": "Réponse attendue"
+      "predictExpected": "Réponse attendue",
+      "prepTitle": "Avant le cours : une vérification de 10 minutes",
+      "prep": {
+        "run": "Ouvrez l’adresse de la leçon sur l’ordinateur relié au vidéoprojecteur et faites-la une fois du début à la fin. Cela prend une dizaine de minutes, et ensuite vous connaîtrez chaque écran que verront vos élèves.",
+        "classMode": "Activez « {classMode} » avec le bouton en forme d’écran au-dessus du cerveau. Le texte et les boutons s’agrandissent pour le vidéoprojecteur, et l’adresse se termine par ?mode=class, ce qui permet de l’enregistrer en favori sous cette forme.",
+        "network": "Vérifiez la leçon sur le téléphone d’un élève, connecté au réseau de l’établissement. Le circuit se télécharge à la première ouverture d’une leçon : ouvrez-la donc sur l’ordinateur du vidéoprojecteur quelques minutes avant le cours.",
+        "print": "Imprimez une fiche d’activité par binôme, et écrivez l’adresse de la leçon au tableau ou envoyez-la au groupe de la classe.",
+        "language": "Chaque élève peut choisir sa propre langue dans le menu des langues en haut de la page, ce qui permet à une classe mixte de travailler côte à côte."
+      },
+      "clickTitle": "Pas à pas dans l’application",
+      "clickLead": "Ce que les élèves voient, dans l’ordre, et sur quoi appuyer. Les noms entre guillemets sont ceux des boutons à l’écran.",
+      "click": {
+        "story": "La leçon s’ouvre sur une courte bande dessinée. Appuyez sur « {next} » pour tourner les cases, ou sur « {skipStory} » si la classe l’a déjà lue.",
+        "zoom": "Vient ensuite le zoom, de la mouche entière jusqu’à un seul neurone. Appuyez sur « {zoomIn} » à chaque niveau, posez la question de ce niveau tirée de ce guide, puis appuyez sur « {startMission} ».",
+        "read": "Avant la première étape, appuyez sur le bouton « ? » au-dessus du cerveau. Ses quatre courts écrans expliquent ce que signifient les lignes, les couleurs et les boutons. Lisez-les une fois à voix haute, et la classe saura lire l’écran seule.",
+        "steps": "Chaque étape indique sur quel bouton appuyer, et ce bouton s’allume en bas de l’écran. Les autres boutons restent verrouillés jusqu’au jeu libre, pour que personne ne saute une étape par erreur.",
+        "predict": "Avant l’étape où l’on fait taire des cellules, les élèves choisissent ce qui va se passer selon eux. Le bouton n’apparaît qu’une fois le choix fait, si bien que chaque élève s’engage sur une hypothèse.",
+        "question": "Après la dernière étape arrive « {question} ». Une mauvaise réponse n’est pas marquée comme fausse : la leçon invite à en essayer une autre, alors laissez les binômes débattre avant de choisir.",
+        "free": "Ensuite, « {freePlay} » débloque tous les boutons. « {speed} » ralentit le signal, et « {stepMode} » marque une pause après chaque groupe de cellules qui s’active, la façon la plus claire de montrer l’ordre au vidéoprojecteur. Les exercices sous le cerveau cachent leurs réponses derrière « {showAnswer} ».",
+        "share": "« {share} » copie un lien qui rejoue le parcours d’un élève, geste par geste. Demandez-le en devoir, et ouvrez-le pour voir exactement ce qu’il a fait.",
+        "lost": "Perdu ? « {again} » ramène à l’étape 1, le bouton en forme de loupe rouvre le zoom, et le bouton « ? » rouvre l’explication de l’écran."
+      },
+      "shortTitle": "Quand le temps manque",
+      "short": {
+        "twenty": {
+          "title": "Une version en 20 minutes",
+          "text": "Posez la question d’ouverture (3 min). Lancez « {showMe} » sur l’écran partagé et arrêtez-vous avant la question de la leçon (7 min). Faites voter la classe à main levée sur la question, puis révélez la réponse (5 min). Terminez par une question de discussion et une idée reçue tirées de ce guide (5 min)."
+        },
+        "noDevices": {
+          "title": "Sans appareils pour les élèves",
+          "text": "Menez toute la leçon depuis votre écran. Avant chaque appui, la classe annonce une prédiction à voix haute, et un élève différent vient appuyer sur le bouton à chaque fois. Les binômes remplissent la fiche en regardant."
+        },
+        "homework": {
+          "title": "En devoir à la maison",
+          "text": "Les élèves ouvrent la leçon chez eux, la terminent et vous envoient le lien obtenu avec « {share} », avec la fiche d’activité. Commencez le cours suivant en projetant le parcours d’un élève et en en discutant."
+        }
+      },
+      "troubleTitle": "Si quelque chose ne marche pas",
+      "trouble": {
+        "blank": {
+          "problem": "Le cerveau n’apparaît pas.",
+          "fix": "Les graphismes du navigateur (WebGL) sont désactivés, souvent par un réglage de l’établissement. Ouvrez la leçon dans un autre navigateur ou sur un téléphone."
+        },
+        "slow": {
+          "problem": "La leçon se charge lentement.",
+          "fix": "À la première visite, le circuit se télécharge. Ouvrez la leçon sur l’ordinateur du vidéoprojecteur avant le cours ; elle s’ouvrira plus vite ensuite."
+        },
+        "fast": {
+          "problem": "Ça va trop vite pour suivre.",
+          "fix": "La leçon se déroule déjà au ralenti. En jeu libre, réglez « {speed} » au plus lent, ou activez « {stepMode} »."
+        },
+        "ahead": {
+          "problem": "Les élèves se précipitent et passent à côté de l’essentiel.",
+          "fix": "Demandez aux binômes d’écrire une prédiction sur la fiche avant chaque appui, et vérifiez-la en passant dans les rangs. Rien ne bouge tant qu’ils n’appuient pas : la leçon les attend."
+        },
+        "phone": {
+          "problem": "Les écrans de téléphone semblent petits.",
+          "fix": "Tournez le téléphone à l’horizontale, faites glisser le cerveau pour le tourner et pincez pour zoomer. Ou faites partager une tablette ou un ordinateur portable à chaque binôme."
+        }
+      },
+      "backgroundTitle": "Éléments de contexte pour l’enseignant"
     },
     "worksheet": {
       "eyebrow": "Fiche élève · Leçon {number}",
@@ -1133,7 +1212,12 @@
           "circuit": "L’odeur arrive par les cellules orange. À votre avis, quelle couleur atteint-elle en dernier ?",
           "neuron": "Le point est une seule activation. Comment une seule cellule pourrait-elle parler d’une odeur au reste du cerveau ?"
         },
-        "predictWhy": "Quand les trieuses d’odeurs se taisent, l’odeur entre toujours, donc l’orange et le jaune s’allument, mais aucun motif n’arrive aux décodeurs, en rose."
+        "predictWhy": "Quand les trieuses d’odeurs se taisent, l’odeur entre toujours, donc l’orange et le jaune s’allument, mais aucun motif n’arrive aux décodeurs, en rose.",
+        "background": {
+          "a": "Une drosophile sent grâce à des neurones récepteurs situés sur ses antennes et sur deux petits organes près de la bouche. Chacun de ces neurones porte une sorte principale de récepteur olfactif, et la mouche en a environ 50 sortes. Tous les neurones qui portent le même récepteur envoient leurs axones vers le même petit nœud de synapses du lobe antennaire, appelé glomérule. Une odeur arrive donc au cerveau sous forme d’un motif de glomérules actifs, comme dans le bulbe olfactif d’un mammifère.",
+          "b": "Les neurones de projection transmettent ce motif au corps pédonculé, qui compte environ 2 000 cellules de Kenyon de chaque côté du cerveau. Chaque cellule de Kenyon écoute une poignée de neurones de projection choisis presque au hasard, et seule une petite part des cellules de Kenyon s’active pour une odeur donnée. Ce codage clairsemé sépare les odeurs proches. Un petit ensemble de neurones de sortie, environ 20 types, lit les cellules de Kenyon et pousse la mouche vers une odeur ou l’en éloigne.",
+          "c": "L’apprentissage se fait là où les cellules de Kenyon rencontrent les neurones de sortie. Quand une odeur arrive avec du sucre ou avec un choc, des neurones à dopamine libèrent de la dopamine sur ces synapses et modifient leur force, si bien que la même odeur active ensuite les neurones de sortie autrement. C’est pourquoi le corps pédonculé est un modèle classique de la mémoire. La leçon montre le trajet qu’emprunte cette mémoire, mais son modèle n’a pas de dopamine et ses synapses ne changent jamais."
+        }
       },
       "compass": {
         "goal": "Les élèves constatent qu’un anneau de neurones garde l’orientation de la mouche sous la forme d’une seule tache d’activité, et que l’inhibition exercée par les neurones en anneau maintient cette tache en place.",
@@ -1193,7 +1277,12 @@
           "circuit": "Ces cellules forment un anneau. Pourquoi un anneau serait-il une bonne forme pour une boussole ?",
           "neuron": "Voici une cellule d’orientation. Si elle s’active, que dit-elle, à votre avis, sur le côté vers lequel la mouche est tournée ?"
         },
-        "predictWhy": "Les cellules d’orientation continuent de s’activer, donc la bosse ne disparaît pas. Sans repères pour l’accrocher, elle quitte sa place et se met à errer."
+        "predictWhy": "Les cellules d’orientation continuent de s’activer, donc la bosse ne disparaît pas. Sans repères pour l’accrocher, elle quitte sa place et se met à errer.",
+        "background": {
+          "a": "La boussole de la mouche se trouve dans le complexe central, au milieu du cerveau. Ses cellules de cap, appelées neurones E-PG, reçoivent leurs entrées dans le corps ellipsoïde, une structure en forme de beignet. À chaque instant, un seul groupe de cellules de cap voisines est actif, une « bosse » d’activité, et la position de cette bosse sur l’anneau représente la direction vers laquelle la mouche est tournée. Johannes Seelig et Vivek Jayaraman ont vu la bosse bouger pour la première fois chez une mouche vivante en 2015.",
+          "b": "Tourner déplace la bosse. Les neurones de rotation, appelés neurones P-EN, reçoivent un signal sur la rotation de la mouche elle-même et se connectent à des cellules de cap situées une position plus loin sur l’anneau : un virage à gauche pousse la bosse dans un sens, un virage à droite dans l’autre. La mouche met à jour son cap à partir de ses propres mouvements, comme on peut tourner sur place les yeux fermés et savoir encore à peu près où l’on regarde.",
+          "c": "Compter seulement ses rotations accumule des erreurs, alors la vision corrige. Les neurones en anneau apportent dans le corps ellipsoïde une information visuelle, par exemple la position du soleil ou d’un bord lumineux. Ils inhibent les cellules de cap, ce qui ancre la bosse au monde. Sans eux, la bosse dérive, et c’est ce que montre l’étape de la leçon où on les fait taire. Les mammifères ont un système semblable : les cellules de direction de la tête, découvertes chez le rat dans les années 1980."
+        }
       },
       "escape": {
         "goal": "Les élèves suivent un réflexe des yeux jusqu’aux muscles des pattes en 30 millisecondes environ, et montrent que la fuite rapide dépend d’un seul maillon : la fibre géante.",
@@ -1253,7 +1342,12 @@
           "circuit": "Des centaines de cellules bleues, et seulement deux lignes rouges, une de chaque côté. Que remarquez-vous sur le trajet ?",
           "neuron": "Cette cellule est étonnamment épaisse. En quoi un gros fil aiderait-il à fuir vite ?"
         },
-        "predictWhy": "Les neurones d’approche s’activent toujours, donc la mouche voit le tue-mouches, mais comme la fibre géante se tait, le signal n’arrive jamais aux neurones du saut, et ils restent éteints."
+        "predictWhy": "Les neurones d’approche s’activent toujours, donc la mouche voit le tue-mouches, mais comme la fibre géante se tait, le signal n’arrive jamais aux neurones du saut, et ils restent éteints.",
+        "background": {
+          "a": "La fuite d’une mouche commence dans ses yeux. Des neurones visuels comme LC4 et LPLC2 s’activent quand quelque chose grossit vite dans le champ de vision, ce que fait un objet sur une trajectoire de collision. Ce sont les neurones d’approche de la leçon. Ils sont reliés à la fibre géante, un très grand neurone de chaque côté du cerveau, qui descend dans le cordon nerveux, l’équivalent de la moelle épinière chez la mouche.",
+          "b": "La fibre géante transmet son signal surtout par des jonctions communicantes, des synapses électriques qui laissent le courant passer directement d’une cellule à la suivante presque sans délai. Elle commande le motoneurone du muscle de saut de la patte et, par un neurone de plus, les muscles du vol, si bien qu’un potentiel d’action dans la fibre géante fait décoller la mouche en quelques millisecondes. Son épaisseur compte aussi : une fibre plus large conduit son signal plus vite.",
+          "c": "Les mouches ont deux façons de s’échapper. Quand elles ont le temps, elles lèvent d’abord les ailes puis décollent de façon stable. Quand la menace est toute proche, la fibre géante s’active et la mouche décolle aussitôt, moins stable mais plus tôt. Des chercheurs l’ont montré en 2014 en filmant des milliers de décollages à haute vitesse. La leçon ne modélise que la voie rapide, par la fibre géante."
+        }
       }
     }
   },

@@ -116,7 +116,7 @@ describe("teacher guides", () => {
     }
     assert.match(
       page("[locale]/teachers/[lesson]/worksheet/page.tsx"),
-      /robots: \{ index: false/,
+      /index: false,/,
     );
   });
 

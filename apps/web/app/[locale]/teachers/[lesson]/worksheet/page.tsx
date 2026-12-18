@@ -53,10 +53,10 @@ export async function generateMetadata({
       shareTitle: t("teachers.meta.worksheetTitle", { title }),
       description: t("teachers.meta.worksheetDescription", { title }),
       image: shareImagePath(locale, `lesson-${entry.id}`, card.version),
+      // A sheet of blank lines is for printing, not for search results.
+      index: false,
       imageAlt: card.alt,
     }),
-    // A sheet of blank lines is for printing, not for search results.
-    robots: { index: false, follow: true },
   };
 }
 
